@@ -1,4 +1,4 @@
-## [[XGIMI Horizon 20 Series projectors information|Horizon20Info]]
+## [[XGIMI Horizon 20 Series projectors information]]
 
 ### Disclaimer
 
