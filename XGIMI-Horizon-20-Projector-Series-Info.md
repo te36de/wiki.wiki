@@ -1,6 +1,5 @@
 ## 
 
-# Disclaimer
 
 ### Power connector
 
