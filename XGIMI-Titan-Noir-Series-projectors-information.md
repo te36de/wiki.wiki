@@ -4,7 +4,7 @@
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
-DC barrel connector is 8mm, length of cable from power brick to projector
+DC barrel connector is likele the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
 is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
 ## Reviews
