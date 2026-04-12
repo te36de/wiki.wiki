@@ -1,3 +1,12 @@
+## Specs
+
+### Power
+
+Power brick is 
+[[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
+DC barrel connector is 8mm, length of cable from power brick to projector
+is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
+
 ## Reviews
 ### [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
 
