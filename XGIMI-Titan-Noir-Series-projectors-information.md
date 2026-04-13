@@ -1,11 +1,29 @@
 ## Specs
 
+Differences between Titan Noir (base model), Pro and Max: Number of RGB laser modules: 30, 40, 50. Resulting in ISO brightness: 4800, 6000, 7000 and native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
+
 ### Power
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
 DC barrel connector is likele the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
 is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
+
+## Comparisons
+
+### To Epson QB1000
+
+From [[alexlucianobranca|https://www.avsforum.com/posts/64555945/]]: Benefits of TNM over QB1000:
+
+- DCI-P3 coverage
+- Rec. 2020 coverage
+- 3,300–3,500 ANSI lumens in F3 mode and 3,500–4,000 contrast (on/off)
+- 3D
+- Low noise at maximum laser power (32 dB)
+- Improved perceived resolution thanks to DLP technology
+
+Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for the QB1000 is an optimistic estimate; in natural mode, it should reach around 2500–2700 lumens depending on whether it’s set to tele or wide. Contrast varies similarly, ranging from 4000 to 7000 depending on the setting.
+
 
 ## Reviews
 ### [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
@@ -18,4 +36,6 @@ Highly recommends the TNM.
 
 ## [[mondoprojos.fr|https://www.mondoprojos.fr/2026/04/03/test-xgimi-titan-noir-max/]] 04/03/2026
  
-Explains new SST DMD chip used in Titan Noir Max (TNM) versus prior TRP generation, 
+Explains new SST DMD chip used in Titan Noir Max (TNM) versus prior TRP generation, ...
+
+## [all things tech - preliminary | https://www.youtube.com/watch?v=FSeVsTvItgI]]
