@@ -1,5 +1,9 @@
 ## [[XGIMI Horizon 20 Projector Series Info]]
 
+## [[XGIMI Titan Noir Series projectors information]]
+
+## [[Various References]]
+
 ### Disclaimer
 
 This is an independent, community-driven wiki created by enthusiasts and is not affiliated with, endorsed by, or sponsored by any vendor, manufacturer, or their affiliates. Any trademarks, product names, or brands referenced are the property of their respective owners and are used for identification purposes only.
