@@ -26,6 +26,9 @@ Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for t
 
 
 ## Reviews
+
+### [[My Projector Tech Place | https://www.youtube.com/watch?v=1_FM-xL8Qyc]] (04/13/2026)
+
 ### [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
 
 French, but you can use youtube CC subtitle translation into your language of choice.
