@@ -1,6 +1,16 @@
 ## Specs
 
-Differences between Titan Noir (base model), Pro and Max: Number of RGB laser modules: 30, 40, 50. Resulting in ISO brightness: 4800, 6000, 7000 and native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
+Differences between Titan Noir (base model), Pro and Max: 
+
+* Number of RGB laser modules: 30, 40, 50.
+* ISO brightness: 4800, 6000, 7000
+* native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
+
+* AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [https://www.avsforum.com/posts/64560039/](XGIMI Yoyo).
+
+* The TITAN Black models support adaptive ambient light output, meaning they are equipped with an ambient light sensor that automatically adjusts the brightness according to the environment. [Crazykingpin](https://www.avsforum.com/posts/64549745/). 
+* DBLE can be activated at all brightness levels, from 1 to 10 [Crazykingpin](https://www.avsforum.com/posts/64549745/). On H20, DBLE forced brightness level 10.
+* TITAN Black series has undergone SGS testing for low speckle and low chromatic aberration., reaching A+ level [Crazykingpin](https://www.avsforum.com/posts/64549745/).
 
 ### Power
 
