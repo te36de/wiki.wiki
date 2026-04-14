@@ -6,6 +6,8 @@ Interesting table to show how it is important to know contrast not only on a mos
 
 With higher ADL, stray light seemingly intrudes significantly onto black level.
 
+### [ADL image analyzer online for images](https://pixelht.com/adl-image-analyzer/) (from [PixelPusher15](https://www.avsforum.com/posts/64559490/))
+
 ## 24 fps articles
 
 ### [The Big Judder Problem and the Overhyping of 24p](https://www.projectorcentral.com/judder_24p.htm) 
