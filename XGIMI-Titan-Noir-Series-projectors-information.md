@@ -1,10 +1,14 @@
 ## Specs
 
-Differences between Titan Noir (base model), Pro and Max: 
+### Differences between Titan Noir (base model), Pro and Max: 
 
 * Number of RGB laser modules: 30, 40, 50.
 * ISO brightness: 4800, 6000, 7000
 * native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
+
+### Common Specs
+
+* 24fps play back from 60fps via frame-blending: A,A,A+B,B,B - as on H20 series. Reduction of XPR refresh rate to 192Hz under discussion [XGIMI Yoyo](https://www.avsforum.com/posts/64560065/).
 
 * AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [https://www.avsforum.com/posts/64560039/](XGIMI Yoyo).
 
