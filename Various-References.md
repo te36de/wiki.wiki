@@ -1,3 +1,11 @@
+## Contrast
+
+### [Contrast versus Average Display Luminance (ADL)](https://www.avsforum.com/posts/64559337/)
+
+Interesting table to show how it is important to know contrast not only on a mostly black screen (low ADL), but also in one with a lot of bright picture elements. ANSI contrast is for 50% ADL.
+
+With higher ADL, stray light seemingly intrudes significantly onto black level.
+
 ## 24 fps articles
 
 ### [The Big Judder Problem and the Overhyping of 24p](https://www.projectorcentral.com/judder_24p.htm) 
