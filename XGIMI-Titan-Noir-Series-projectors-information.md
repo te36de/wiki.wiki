@@ -116,7 +116,8 @@ Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for t
 
 ### [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/)
 
-Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds. 
+Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
+See also: https://www.avsforum.com/posts/64560337/ 
 
 ## Reviews
 
