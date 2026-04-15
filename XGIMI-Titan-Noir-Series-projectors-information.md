@@ -22,14 +22,25 @@ The same logic applies vertically. The default lens position is defined as 100%,
 
 ### Common Specs
 
-*Lens s
+* Lens memory, via future OTA update ((XGIMI Yoyo)[https://www.avsforum.com/posts/64560088/])
+
+* Anti-RBE with lower (dithering) noise than on Valerion Max ([XGIMI Yoyo](https://www.avsforum.com/posts/64560100/)
+
 * 24fps play back from 60fps via frame-blending: A,A,A+B,B,B - as on H20 series. Reduction of XPR refresh rate to 192Hz under discussion [XGIMI Yoyo](https://www.avsforum.com/posts/64560065/).
 
 * AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [https://www.avsforum.com/posts/64560039/](XGIMI Yoyo).
 
 * The TITAN Black models support adaptive ambient light output, meaning they are equipped with an ambient light sensor that automatically adjusts the brightness according to the environment. [Crazykingpin](https://www.avsforum.com/posts/64549745/). 
+
 * DBLE can be activated at all brightness levels, from 1 to 10 [Crazykingpin](https://www.avsforum.com/posts/64549745/). On H20, DBLE forced brightness level 10.
+
 * TITAN Black series has undergone SGS testing for low speckle and low chromatic aberration., reaching A+ level [Crazykingpin](https://www.avsforum.com/posts/64549745/).
+
+### Mechanical
+
+* The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
+
+* Proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
 
 ### Power
 
