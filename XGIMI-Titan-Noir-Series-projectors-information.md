@@ -1,16 +1,28 @@
-## Specs
+# Specs
 
-### Differences between Titan Noir (base model), Pro and Max: 
+## Optics
+
+### Lasers
+
+Numbers for Titan Noir (base model), Pro and Max:
 
 * Number of RGB laser modules: 30, 40, 50.
 * ISO brightness: 4800, 6000, 7000
 * native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
 
+THE NUMBER OF LASERS (AND RESULTING DIFFERENCE IN MAX POWER CONSUMPTION) ARE SEEMINGLY THE ONLY DIFFERENCES BETWEEN THE THREE TITAN NOIR MODELS!
+
+### Optical Engine
+
+The optical engine and lens assembly are sealed. This effectively prevents dust ingress and ensures long-term image stability without maintenance concerns. [Yoyo](https://www.avsforum.com/posts/64560061/).
+
+### Zoom
+
 ### Lens Shift
 
 Vertical ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))
 
-In comparison H20 series: Vertical ±120%, Horizontal ±45% ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max))
+In comparison, H20 series: Vertical ±120%, Horizontal ±45% ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max))
 
 Clarification of Parameter Definitions
 
@@ -20,9 +32,29 @@ The advertised value of 50% represents the total horizontal movement range relat
 - Vertical Lens Shift: 
 The same logic applies vertically. The default lens position is defined as 100%, allowing for an additional 30% upward shift and up to 130% downward shift relative to the image height.
 
-### Common Specs
+### Digital Mirror Engine
 
-* Lens memory, via future OTA update ((XGIMI Yoyo)[https://www.avsforum.com/posts/64560088/])
+TN series uses the new, Texas Instruments (TI) so-called 'SST' Digital Mirror Device (DMD) chip, whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness (better heat dissipation). SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also as a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
+
+Like XXX
+
+## Video
+
+### 3D Support
+
+Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing formats are supported. ([Yoyo](https://www.avsforum.com/posts/64560061/)). 
+
+At FCS, 3D decoding needs to be configured explicitly (as on H20), but only with options Top-and-Bottom or Side-by-Side. Frame Packing is recognized (automatically), when Top-and-Bottom is configured (Assumption from ([Yoyo](https://www.avsforum.com/posts/64560061/). Verification TBD.
+
+Automatic recognition of 3D video signal and switching is planned ([userjot](https://xgimi.userjot.com/board/p/automatic-3d-formats-detection)).
+
+Note that HDMI1.4b, which specified the 3D video formats to be supported for TV 3D and Blu Ray 3D does only mandate FullHD 3D, 1920x1080@24fps for Blu ray and Half HD Side-By-Side (960x1080@60fps) and Half HD Top-And-Bottom (1920x540@60fps). 
+
+On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-Side (SBS) are supported at 60fps and full HD resolution (1920x1080). Up to 60fps at FullHD resolution specifically enabled stereoscopic 3D gaming (where 24fps is too low for fluid game play). This still is TBD tested on TN.
+
+## Common Specs
+
+* Lens memory, via future OTA update ((Yoyo)[https://www.avsforum.com/posts/64560088/])
 
 * Anti-RBE with lower (dithering) noise than on Valerion Max ([XGIMI Yoyo](https://www.avsforum.com/posts/64560100/)
 
@@ -36,22 +68,24 @@ The same logic applies vertically. The default lens position is defined as 100%,
 
 * TITAN Black series has undergone SGS testing for low speckle and low chromatic aberration., reaching A+ level [Crazykingpin](https://www.avsforum.com/posts/64549745/).
 
-### Mechanical
+## Mechanical
 
 * The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
 
 * Proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
 
-### Power
+## Electrical
+
+### Power Brick
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
-DC barrel connector is likele the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
+DC barrel connector is likely the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
 is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
-## Comparisons
+# Comparisons
 
-### To Epson QB1000
+## To Epson QB1000
 
 From [[alexlucianobranca|https://www.avsforum.com/posts/64555945/]]: Benefits of TNM over QB1000:
 
