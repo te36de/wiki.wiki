@@ -58,6 +58,8 @@ In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm fur
 
 Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing formats are supported. ([Yoyo](https://www.avsforum.com/posts/64560061/)). 
 
+RBE reduction is supported in conjunction with 3D playback [Yoyo](https://www.avsforum.com/posts/64561440/).
+
 At FCS, 3D decoding needs to be configured explicitly (as on H20), but only with options Top-and-Bottom or Side-by-Side. Frame Packing is recognized (automatically), when Top-and-Bottom is configured (Assumption from ([Yoyo](https://www.avsforum.com/posts/64560061/). Verification TBD.
 
 Automatic recognition of 3D video signal and switching is planned ([userjot](https://xgimi.userjot.com/board/p/automatic-3d-formats-detection)).
