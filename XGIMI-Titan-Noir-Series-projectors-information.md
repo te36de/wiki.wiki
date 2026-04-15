@@ -34,9 +34,23 @@ The same logic applies vertically. The default lens position is defined as 100%,
 
 ### Digital Mirror Engine
 
-TN series uses the new, Texas Instruments (TI) so-called 'SST' Digital Mirror Device (DMD) chip, whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness (better heat dissipation). SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also as a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
+TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digital Mirror Device (DMD) chip (0.47"), whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness through better heat dissipation. SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
 
-Like XXX
+### DLPC, rolling buffer
+
+Like H20, TN uses a new TI DLP Controller (DLPC) chip from the 84x5 series, which relies on the use of rolling-buffer as opposed to double buffer and buffer flipping on the prior DLPC chips from TI. For TRP DMD chips, the use of this new, rolling-buffer DLPC was optional, Valerion Max uses a traditional DLPC, H20 uses the rolling-buffer DLPC. For SST DMD chips, TI seems to only support rolling-buffer DLPC though.
+
+Rolling buffer is the method by which especially gaming LCD achieve lowest latency. The display is updated line-by-line sequentially from the rolling buffer, lagging often only a few lines the just arriving HDMI signal of the same frequency. Latency can therefore be reduced from the frame interval (such as 16.6msec for a 60fps video signal) to as low as 1 msec.
+
+For DLP systems, the use of a rolling buffer causes new challenges because unlike LCD, DLP renders the colors of each pixel not simultaneously, but sequentially. Instead of rendering the image at the same speed as the arriving HDMI signal, the DLP renders for example with three times the speed, first Red, then Green, then Blue. In result, when Red is rendered, the simple rolling buffer would still have the 'old' frame (1), when Green is rendered, the rolling buffer would only be partially filled with the new frame (2), and only when blue is rendered would the new frame (2) be in the rolling buffer. When the the next frame (3) arrives from HDMI, the rendering of Red and Green would finally render the missing lines for red and green of frame (2) on the bottom of the image. In result, rolling buffer will always correctly render all colors of all frames, but Red, Green and Blue colors will be rendered in different order for different horizontal bands of the image. This leads to a new variation of the Rainbow Effect (RBE) in the optical cortex of sensitive viewers, which is seen as colorful edges on horizontally or vertically moving objects in the video. This effect is even more pronounced for 4k videos because instead of 3 sequential passes to render a frame, 4k requires 12 passes. With RBE-Reduction methods, even more passes may be used.
+
+XGIMI has annunced to minimize/solve this rolling-buffer "color-tearing" / "screen-tearing" through a firmware upgrade on H20, and it is assumed (TBD), that FCS firmware on TN also resolves this issue ([Yoyo](https://www.avsforum.com/posts/64560061/)): "We have successfully resolved the screen tearing issue, ensuring a smooth, seamless visual experience across all content sources".
+
+### Dual Iris
+
+TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement.
+In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
+
 
 ## Video
 
