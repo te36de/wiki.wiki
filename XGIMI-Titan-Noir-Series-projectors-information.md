@@ -141,7 +141,7 @@ XGIMI is using [xgimi.userjot.com](https://xgimi.userjot.com) to collect user wi
 
 # Possible Issues
 
-## [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/)
+## [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/))
 
 Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
-See also: https://www.avsforum.com/posts/64560337/. Concern was originally against Titan (not Titan Noir). Reviewers could not confirm concern - Titan Noir does not seem to suffer from it.
+See also: https://www.avsforum.com/posts/64560337/. Concern was originally against Titan (not Titan Noir). Reviewers could not confirm concern - Titan Noir does not seem to suffer from it ([https://www.avsforum.com/posts/64562604/]).
