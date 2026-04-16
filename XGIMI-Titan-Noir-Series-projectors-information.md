@@ -50,8 +50,12 @@ XGIMI has annunced to minimize/solve this rolling-buffer "color-tearing" / "scre
 
 ### Dual Iris
 
-TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement.
-In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
+TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. 
+
+The iris' can be configured statically for one out of five aperture steps. Each further step closes the iris' a bit more, therefore increasing contract because of the reduction in stray light, while simultaneously reducing brightness. Alternative, the iris can be set to dynamic, in which case it will dynamically open and close at the speed of msec based on image analysis.
+
+This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
+
 
 ## Video
 
