@@ -18,10 +18,11 @@ The optical engine and lens assembly are sealed. This effectively prevents dust 
 
 ### Zoom
 
-![Titan Noir](https://raw.githubusercontent.com/te36de/wiki/main/images/titan_noir_distances.webp)
+Much better throw ratio: 0.98:1 - 2.00:1, compared to 1.2:1 – 1.5:1 for the H20 series.
 
-![Titan Noir](images/titan_noir_distances.webp)
+The throw ratio was confirmed by [Alex Luxia Brancale](https://alexlucianobrancale.wordpress.com) in his preview. The following image is also from his preview.
 
+![Titan Noir Zoom image from Alex Lucia Brancale](https://alexlucianobrancale.wordpress.com/wp-content/uploads/2026/04/distanza.png)
 
 ### Lens Shift
 
@@ -128,11 +129,13 @@ Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for t
  
 # Reviews
 
+## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
+
 ## [My Projector Tech Place](https://www.youtube.com/@MyProjectorTech) (@LawGuy) 
 
-## [XGIMI Titan Max -- Home Theater AND Lifestyle Projector](https://www.youtube.com/watch?v=1_FM-xL8Qyc) (04/13/2026)
+### [XGIMI Titan Max -- Home Theater AND Lifestyle Projector](https://www.youtube.com/watch?v=1_FM-xL8Qyc) (04/13/2026)
 
-## [XGIMI Titan Noir Versus Hisense C5 (XR10) -- Dynamic Contrast Battle](https://www.youtube.com/watch?v=Kf-zewsM4Z4)
+### [XGIMI Titan Noir Versus Hisense C5 (XR10) -- Dynamic Contrast Battle](https://www.youtube.com/watch?v=Kf-zewsM4Z4)
 
 ## [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
 
