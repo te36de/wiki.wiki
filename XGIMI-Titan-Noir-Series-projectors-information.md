@@ -18,6 +18,11 @@ The optical engine and lens assembly are sealed. This effectively prevents dust 
 
 ### Zoom
 
+![Titan Noir](https://raw.githubusercontent.com/te36de/wiki/main/images/titan_noir_distances.webp)
+
+![Titan Noir](images/titan_noir_distances.webp)
+
+
 ### Lens Shift
 
 Vertical ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))
