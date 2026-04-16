@@ -51,7 +51,6 @@ XGIMI has annunced to minimize/solve this rolling-buffer "color-tearing" / "scre
 TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement.
 In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
 
-
 ## Video
 
 ### 3D Support
@@ -113,22 +112,16 @@ From [[alexlucianobranca|https://www.avsforum.com/posts/64555945/]]: Benefits of
 - Improved perceived resolution thanks to DLP technology
 
 Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for the QB1000 is an optimistic estimate; in natural mode, it should reach around 2500–2700 lumens depending on whether it’s set to tele or wide. Contrast varies similarly, ranging from 4000 to 7000 depending on the setting.
+ 
+# Reviews
 
-## Possible Issues
+## [My Projector Tech Place](https://www.youtube.com/@MyProjectorTech) (@LawGuy) 
 
-### [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/)
+## [XGIMI Titan Max -- Home Theater AND Lifestyle Projector](https://www.youtube.com/watch?v=1_FM-xL8Qyc) (04/13/2026)
 
-Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
-See also: https://www.avsforum.com/posts/64560337/ 
+## [XGIMI Titan Noir Versus Hisense C5 (XR10) -- Dynamic Contrast Battle](https://www.youtube.com/watch?v=Kf-zewsM4Z4)
 
-## Reviews
-
-### [My Projector Tech Place](https://www.youtube.com/@MyProjectorTech) (@LawGuy) 
-
-#### [XGIMI Titan Max -- Home Theater AND Lifestyle Projector](https://www.youtube.com/watch?v=1_FM-xL8Qyc) (04/13/2026)
-#### [XGIMI Titan Noir Versus Hisense C5 (XR10) -- Dynamic Contrast Battle](https://www.youtube.com/watch?v=Kf-zewsM4Z4)
-
-### [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
+## [[Benji TV | https://www.youtube.com/watch?v=GkKtTf-xAPI]] 04/09/2026
 
 French, but you can use youtube CC subtitle translation into your language of choice.
 
@@ -140,4 +133,15 @@ Highly recommends the TNM.
  
 Explains new SST DMD chip used in Titan Noir Max (TNM) versus prior TRP generation, ...
 
-## [all things tech - preliminary | https://www.youtube.com/watch?v=FSeVsTvItgI]]
+## [all things tech - preliminary](https://www.youtube.com/watch?v=FSeVsTvItgI)
+
+# Feature requests
+
+XGIMI is using [xgimi.userjot.com](https://xgimi.userjot.com) to collect user wishes for features.
+
+# Possible Issues
+
+## [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/)
+
+Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
+See also: https://www.avsforum.com/posts/64560337/. Concern was originally against Titan (not Titan Noir). Reviewers could not confirm concern - Titan Noir does not seem to suffer from it.
