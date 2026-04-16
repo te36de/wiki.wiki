@@ -64,7 +64,11 @@ The iris' can be configured statically for one out of five aperture steps. Each 
 
 This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
 
+## Laser brightness
 
+Laser brightness can be configured for a value from 1..10 as well as one additional power boost.
+
+Brightness may be limited on higher f-stop settings, such as f7 may limit brightness to 7 to protect the aperture from overheating [Lawguy](https://www.avsforum.com/posts/64563223/).
 ## Video
 
 ### 3D Support
