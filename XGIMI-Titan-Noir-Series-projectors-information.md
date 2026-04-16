@@ -24,15 +24,17 @@ Vertical ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/6
 
 In comparison, H20 series: Vertical ±120%, Horizontal ±45% ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max))
 
-Clarification of Parameter Definitions
+Note that these number are doubled from the way these numbers are typically reported by other projector vendors.
+
+Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
+
+Clarification of Parameter Definitions ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))
 
 - Horizontal Lens Shift: 
 The advertised value of 50% represents the total horizontal movement range relative to the screen width. In practice, this allows the image to be shifted approximately 25% to the left and 25% to the right from the optical center position.
 
 - Vertical Lens Shift: 
 The same logic applies vertically. The default lens position is defined as 100%, allowing for an additional 30% upward shift and up to 130% downward shift relative to the image height.
-
-Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
 
 ### Digital Mirror Engine
 
