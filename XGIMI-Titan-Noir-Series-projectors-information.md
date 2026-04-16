@@ -32,6 +32,8 @@ The advertised value of 50% represents the total horizontal movement range relat
 - Vertical Lens Shift: 
 The same logic applies vertically. The default lens position is defined as 100%, allowing for an additional 30% upward shift and up to 130% downward shift relative to the image height.
 
+Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
+
 ### Digital Mirror Engine
 
 TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digital Mirror Device (DMD) chip (0.47"), whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness through better heat dissipation. SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
