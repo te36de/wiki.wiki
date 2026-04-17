@@ -6,7 +6,7 @@ Details about active 3D and glasses for them.
 
 [projectorjunkies](https://www.projectorjunkies.com/3d-glasses-war-awol-vs-xpand-vs-benq/)
 
-Great detailed comparison AWOL XPAND and BenQ 3D DLP glasses.
+Great detailed comparison AWOL, XPAND and BenQ 3D DLP glasses.
 
 [That Shelf](https://www.youtube.com/watch?v=nKAfArU4_t0)
 
