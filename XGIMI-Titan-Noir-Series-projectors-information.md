@@ -135,7 +135,13 @@ Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for t
  
 # Reviews
 
+## [cheapaudioman](https://www.youtube.com/watch?v=HCkE8N5tBXY)
+
+Non-technical review from an audio fanatic. Nice discussion about home cinema for family time. Mentions sealed optics and show ad-hoc projector isntallation.
+
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
+
+Great details including brightness measurements at the end. Proably superceeded by now by a longer review.
 
 ## [My Projector Tech Place](https://www.youtube.com/@MyProjectorTech) (@LawGuy) 
 
