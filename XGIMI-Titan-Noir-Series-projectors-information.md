@@ -103,9 +103,14 @@ On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-S
 
 ## Mechanical
 
+### Desk Stand
 The desk stand are removable, for example when installing it upside down, the desk stand needs to be removed to attach the ceiling mount to the four body screws for the desk stand. Those four screw holes are effectively a proprietary mount interface, their distances to each other is for example not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/)). XGIMI (plans to) offer(s) a custom ceiling mount for it. When using potentially fitting universal mounts, be aware that there is a fan on the front left that must not be obstructed.
 
 When placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/)).
+
+### Lens Center Position
+
+![Lens Center Position](https://www.avsforum.com/attachments/1776389012700-jpeg.3900141) ([Yoyo](https://www.avsforum.com/posts/64564544/)
 
 The four feet of the desk stand can be (un)screwed, so they also double as leveling rods in case the surface is not completely perpendicular to the screen. 
 
