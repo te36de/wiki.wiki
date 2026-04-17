@@ -14,7 +14,11 @@ In-depth review of Xpand X105-DLP-X1 3D DLP glasses. Mentions game-mode in which
 
 [Panasonic DLP-Link ET-LRZ3DGL](https://www.bhphotovideo.com/c/product/1605329-REG/panasonic_et_lrz3dgl_dlp_link_3d_glasses.html)
 
-Most easily available OEM glasses of the famed XPAND X105-DLP-X1 DLP glasses.
+Most easily available OEM glasses of the famed XPAND X105-DLP-X1 DLP glasses. 
+
+[Hi-Shock DLP Pro "Black Diamond"](https://www.avsforum.com/posts/64485705/)
+
+Review of [Hi-Shock 3D glasses](https://www.hi-shock.de/en/dlp-pro-7g.-black-diamond-dlp-link) seemingly well suitable when wearing (bulky) prescription glasses (large).
 
 ## Contrast
 
