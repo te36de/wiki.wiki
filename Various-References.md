@@ -1,3 +1,21 @@
+## 3D Glasses
+
+[kodi wiki 3d](https://kodi.wiki/view/3D#Active_3D_Displays)
+
+Details about active 3D and glasses for them.
+
+[projectorjunkies](https://www.projectorjunkies.com/3d-glasses-war-awol-vs-xpand-vs-benq/)
+
+Great detail=led comparison AWOL XPAND and BenQ 3D DLP glasses.
+
+[That Shelf](https://www.youtube.com/watch?v=nKAfArU4_t0)
+
+In-depth review of Xpand X105-DLP-X1 3D DLP glasses. Mentions game-mode in which you can configure the glasses to only show left or right eye video: Use together with split-screen games. Not demonstrated though.
+
+[Panasonic DLP-Link ET-LRZ3DGL](https://www.bhphotovideo.com/c/product/1605329-REG/panasonic_et_lrz3dgl_dlp_link_3d_glasses.html)
+
+Most easily available OEM glasses of the famed XPAND X105-DLP-X1 DLP glasses.
+
 ## Contrast
 
 ### [Contrast versus Average Display Luminance (ADL)](https://www.avsforum.com/posts/64559337/)
