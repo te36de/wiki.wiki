@@ -24,23 +24,21 @@ The throw ratio was confirmed by [Alex Luxia Brancale](https://alexlucianobranca
 
 ![Titan Noir Zoom image from Alex Lucia Brancale](https://alexlucianobrancale.wordpress.com/wp-content/uploads/2026/04/distanza.png)
 
-### Lens Shift
+### Lens Shift Range
 
-Vertical ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))
+Vertical lens shift range: 130%, horizontal shift range: 50%. Improved from 120%, 45% on H20 series ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max)).
 
-In comparison, H20 series: Vertical ±120%, Horizontal ±45% ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max))
+For example, for a 120" 16:9 screen, the height is ~ 149.5 cm. 149.5 * 130% = 194.26 cm. In the highest setting of the vertical lens shift, the image is 194.26 cm higher up on the wall than in the lowest setting. 
 
-Note that these number are doubled from the way these numbers are typically reported by other projector vendors.
+This maximum vertical lens shift range is only possible without horizontal lens shift. Likewise, the maximum horizontal lens shift is only possible with no vertical lens shift. In the "no" vertical and horizontal lens shift position, the image is centered on the lens. See below for the exact position of the lens on the case.
 
-Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
+When using both vertical and horizontal lens shift, the sum of both is simply limited so that the image still i within the space of the circular lens. This is common to how all projectors handle lens shift. Horizontal lens shift is always percentage wise because the image is 16:9: The image takes up more horizontal lens space than vertical.
 
-Clarification of Parameter Definitions ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))
+Note that XGIMI is reporting this lens shift range as ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/), ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))). 
 
-- Horizontal Lens Shift: 
-The advertised value of 50% represents the total horizontal movement range relative to the screen width. In practice, this allows the image to be shifted approximately 25% to the left and 25% to the right from the optical center position.
+This way to specify lens shift by XGIMI is inconsistent with how other manufacturers are using the ±% terminology. For those other manufacturers like Epson, Sony or JVC, a lens shift of ±100% is a lens shift range of 200%. Unfortunately, Valerion seemingly started toreporting the lens shift range as ±%, which is likely why XGIMI is following suit, so both XGIMI/Valerion official  ±N% numbers must be divided by 2 before being compaarable by those of other manufacturers. This has (at the time of writing this) happened for example for Valerion projectors on projectorcentral, but not for XGIMI TNM.
 
-- Vertical Lens Shift: 
-The same logic applies vertically. The default lens position is defined as 100%, allowing for an additional 30% upward shift and up to 130% downward shift relative to the image height.
+TNM Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
 
 ### Digital Mirror Engine
 
@@ -117,6 +115,17 @@ Power brick is
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
 DC barrel connector is likely the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
 is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
+
+# Measurements
+
+## Contrast at various ADL levels
+
+A nice measurement of the contrast of the TNM at various Average Display Luminance (ADL) using the likely best setting of the TNM, dynamic iris is found here:
+
+![TNM contrast for various ADL levels](https://www.avsforum.com/attachments/1776515183247-png.3900629/), from [realHcD](https://www.avsforum.com/posts/64566653/).
+
+Black Lux at higher ADL increases because of stray light within the TNM optical engine (assuming the elaborate setup did manage to eliminate all room reflections). 
+
 
 # Comparisons
 
