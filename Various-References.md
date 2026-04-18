@@ -22,15 +22,20 @@ Review of [Hi-Shock 3D glasses](https://www.hi-shock.de/en/dlp-pro-7g.-black-dia
 
 ## Contrast
 
-### [Contrast versus Projector versus Environment](https://projectiondream.com/en/contrast-projector-environment/)
-
-Impressive measurement of effective contrast of different projectors (with differently good native contrast) in optimized room versus (bad) white room. Higher contrast of projector provides good benefits up to ca. 2% ADL, but afterwards the (reflected) ambient light in the room kills the contrast.
 
 ### [Contrast versus Average Display Luminance (ADL)](https://www.avsforum.com/posts/64559337/)
 
 Interesting table to show how it is important to know contrast not only on a mostly black screen (low ADL), but also in one with a lot of bright picture elements. ANSI contrast is for 50% ADL.
 
 With higher ADL, stray light seemingly intrudes significantly onto black level.
+
+### [Contrast versus Projector versus Environment](https://projectiondream.com/en/contrast-projector-environment/)
+
+Impressive measurement of effective contrast of different projectors (with differently good native contrast) in optimized room versus (bad) white room. Higher contrast of projector provides good benefits up to ca. 2% ADL, but afterwards the (reflected) ambient light in the room kills the contrast.
+
+### [Brightness of movies (ADL) and contrast measurements](https://projectiondream.com/en/movie-brightness-adl-contrast-measurements/)
+
+Showing how a good percentage of films 30% ? have a median brightness (half of their scenes) of <= 3%.
 
 ### [ADL analyzer online for images](https://pixelht.com/adl-image-analyzer/) (from [PixelPusher15](https://www.avsforum.com/posts/64559490/))
 
