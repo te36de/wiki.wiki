@@ -46,6 +46,8 @@ The same logic applies vertically. The default lens position is defined as 100%,
 
 TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digital Mirror Device (DMD) chip (0.47"), whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness through better heat dissipation. SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
 
+The SST DMD still has the signature 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)).
+
 ### DLPC, rolling buffer
 
 Like H20, TN uses a new TI DLP Controller (DLPC) chip from the 84x5 series, which relies on the use of rolling-buffer as opposed to double buffer and buffer flipping on the prior DLPC chips from TI. For TRP DMD chips, the use of this new, rolling-buffer DLPC was optional, Valerion Max uses a traditional DLPC, H20 uses the rolling-buffer DLPC. For SST DMD chips, TI seems to only support rolling-buffer DLPC though.
@@ -103,16 +105,9 @@ On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-S
 
 ## Mechanical
 
-### Desk Stand
-The desk stand are removable, for example when installing it upside down, the desk stand needs to be removed to attach the ceiling mount to the four body screws for the desk stand. Those four screw holes are effectively a proprietary mount interface, their distances to each other is for example not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/)). XGIMI (plans to) offer(s) a custom ceiling mount for it. When using potentially fitting universal mounts, be aware that there is a fan on the front left that must not be obstructed.
+* The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
 
-When placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/)).
-
-### Lens Center Position
-
-![Lens Center Position](https://www.avsforum.com/attachments/1776389012700-jpeg.3900141) ([Yoyo](https://www.avsforum.com/posts/64564544/)
-
-The four feet of the desk stand can be (un)screwed, so they also double as leveling rods in case the surface is not completely perpendicular to the screen. 
+* Proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
 
 ## Electrical
 
@@ -140,13 +135,7 @@ Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for t
  
 # Reviews
 
-## [cheapaudioman](https://www.youtube.com/watch?v=HCkE8N5tBXY)
-
-Non-technical review from an audio fanatic. Nice discussion about home cinema for family time. Mentions sealed optics and show ad-hoc projector isntallation.
-
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
-
-Great details including brightness measurements at the end. Proably superceeded by now by a longer review.
 
 ## [My Projector Tech Place](https://www.youtube.com/@MyProjectorTech) (@LawGuy) 
 
