@@ -56,6 +56,10 @@ For DLP systems, the use of a rolling buffer causes new challenges because unlik
 
 XGIMI has annunced to minimize/solve this rolling-buffer "color-tearing" / "screen-tearing" through a firmware upgrade on H20, and it is assumed (TBD), that FCS firmware on TN also resolves this issue ([Yoyo](https://www.avsforum.com/posts/64560061/)): "We have successfully resolved the screen tearing issue, ensuring a smooth, seamless visual experience across all content sources".
 
+#### Tearing / Color fringing
+
+[Capek](https://www.avsforum.com/posts/64566961/) summary of viewing experience comparison TNM vs. H20 for the roling-buffer introduced color tearing/fringing issues.
+
 ### Dual Iris
 
 TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. 
