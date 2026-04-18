@@ -22,6 +22,10 @@ Review of [Hi-Shock 3D glasses](https://www.hi-shock.de/en/dlp-pro-7g.-black-dia
 
 ## Contrast
 
+### [Contrast versus Projector versus Environment](https://projectiondream.com/en/contrast-projector-environment/)
+
+Impressive measurement of effective contrast of different projectors (with differently good native contrast) in optimized room versus (bad) white room. Higher contrast of projector provides good benefits up to ca. 2% ADL, but afterwards the (reflected) ambient light in the room kills the contrast.
+
 ### [Contrast versus Average Display Luminance (ADL)](https://www.avsforum.com/posts/64559337/)
 
 Interesting table to show how it is important to know contrast not only on a mostly black screen (low ADL), but also in one with a lot of bright picture elements. ANSI contrast is for 50% ADL.
@@ -29,6 +33,7 @@ Interesting table to show how it is important to know contrast not only on a mos
 With higher ADL, stray light seemingly intrudes significantly onto black level.
 
 ### [ADL analyzer online for images](https://pixelht.com/adl-image-analyzer/) (from [PixelPusher15](https://www.avsforum.com/posts/64559490/))
+
 
 ## 24 fps articles
 
@@ -41,3 +46,9 @@ With higher ADL, stray light seemingly intrudes significantly onto black level.
 ## Aspecta Cinema Player
 
 Android (TV) application that automatically maintains constant image height for videos where aspect ratio changes. Primarily meant to be used with e.g.: 2.39:1 scope screen and movies with a mix of 2.39:1 and 16:9 (IMAX) scenes. [Aspecta Cinema](https://www.avsforum.com/posts/64559941/)
+
+## Tools
+
+### Luxmeter
+
+Recommended Luxmeter Konika Minolta T-10a, for example used by @[The Hookup](https://www.youtube.com/thehookup).
