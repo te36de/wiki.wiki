@@ -122,11 +122,19 @@ is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
 # Measurements
 
-## Contrast at various ADL levels
+## Contrast versus laser brightness
 
-A nice measurement of the contrast of the TNM at various Average Display Luminance (ADL) using the likely best setting of the TNM, dynamic iris is found here:
+Brightness brightness and contrast at F2 (brightest iris setting) for different laser brightness settings, 10...1:
 
-![TNM contrast for various ADL levels](https://www.avsforum.com/attachments/1776515183247-png.3900629/), from [realHcD](https://www.avsforum.com/posts/64566653/).
+![](https://www.avsforum.com/attachments/1776582862592-png.3901038/) From [@alexlucianobrancale](https://www.avsforum.com/posts/64567749/).
+
+If brightness 10 is 100% brightness, it linearly goes down to 37% at brightness 1. Contrast stays very much the same across that whole brightness range. Therefore the TNM does allow to be tuned down from its max brightness  when needed for smaller screens without loss of contrast.
+
+## Contrast at different ADL levels
+
+A measurement of the contrast of the TNM at different Average Display Luminance (ADL) was done by @realHcD. It is using the likely best setting of the TNM, dynamic iris:
+
+![TNM contrast for various ADL levels](https://www.avsforum.com/attachments/1776515183247-png.3900629/) From [realHcD](https://www.avsforum.com/posts/64566653/).
 
 Black Lux at higher ADL increases because of stray light within the TNM optical engine (assuming the elaborate setup did manage to eliminate all room reflections). 
 
