@@ -198,3 +198,7 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * What are the minimum necessary spaces for ventilation ?
 
 * Does TNM automatically set color space based on received HDR signal, e.g.: try "Avatar" (true Rec.2020 color space) versus other UHD videos. Color space should automatically be set.
+
+* Noise levels at different brightnesses [[https://www.avsforum.com/posts/64567753/]].
+
+* List EDID from projector via OSMC Vero V.
