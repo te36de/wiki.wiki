@@ -132,6 +132,12 @@ Brightness brightness and contrast at F2 (brightest iris setting) for different 
 
 If brightness 10 is 100% brightness, it linearly goes down to 37% at brightness 1. Contrast stays very much the same across that whole brightness range. Therefore the TNM does allow to be tuned down from its max brightness  when needed for smaller screens without loss of contrast.
 
+### Contrast versus Iris and Zoom setting
+
+The above contrast versus brightness gives pretty much the worst possible contrast because it uses the highest aperture (most open iris). The following table shows how contrast increases with higher apertures as well when adding dynamic iris and DBLE settings:
+
+![](https://www.avsforum.com/attachments/1776688732086-jpeg.3901507) From [@alexlucianobrancale](https://www.avsforum.com/posts/64569443/).
+
 ### Contrast at different ADL levels
 
 A measurement of the contrast of the TNM at different Average Display Luminance (ADL) was done by @realHcD. It is using the likely best setting of the TNM, dynamic iris:
