@@ -222,6 +222,17 @@ From [[alexlucianobranca|https://www.avsforum.com/posts/64555945/]]: Benefits of
 
 Brightness and contrast of QB1000 likely not better: The 3000-lumen rating for the QB1000 is an optimistic estimate; in natural mode, it should reach around 2500–2700 lumens depending on whether it’s set to tele or wide. Contrast varies similarly, ranging from 4000 to 7000 depending on the setting.
  
+## To Vidda C5 and Dangbei S7 Ultra Max
+
+[HiSense Vidda C5 "boundless" master](https://www.avsforum.com/threads/hisense-vidda-c5-boundless-master.3333455/), [projector-database.com](https://www.projector-database.com/pro/dangbeis7ultramax-en.html), which must be imported from china promises 6800 lumens. [Dangbei S7 Ultra Max](https://www.projector-database.com/pro/dangbeis7ultramax-en.html), which must equally be imported, promises a "native" contrast of 8,000:1. 
+
+[realHcD](https://www.avsforum.com/posts/64569857/) compared TNM with these two projectors and concludes: 
+
+"And now I have the titan Noir, that can (in f2.0) look exactly the same and just as bright as the C5
+And then it can also look even darker (in iris f7.0) than the S7, even my VMax couldn't get that deep
+But it can also (in dynamic) look almost as bright as the C5, with the same popping colors, but simulateously also almost as dark as the S7. And it has full res 3D, which none of the others have
+And it is the most silent of the three."
+
 # Reviews
 
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
