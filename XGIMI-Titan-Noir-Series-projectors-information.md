@@ -163,8 +163,14 @@ In addition:
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
-DC barrel connector is likely the same as Valerion Visionmaster series, DC7909 - outer diameter 7.9mm, inner pin 0.9mm. Length of cable from power brick to projector
-is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
+
+DC barrel connector is the same as Valerion Visionmaster series, informally called DC7909: 7.9 mm × 5.5 mm (outer diameter × inner diameter), with a 0.9 mm center pin [Yoyo](https://www.avsforum.com/posts/64570617/). Unfortunately, XGIMI currently does not officially support third party extension cables. 
+
+Note that this non-support is unlike Valerion, which is permitting this, as long as it is AWG14 or better: [Valerion Support](https://support.valerion.com/hc/en-us/articles/14054262436239-Can-I-use-a-power-extension-cable). 
+
+Some considerations: Valerion Max power supply is 36V, 5A, so the theoretical power consumption - and hence current and voltage drop of TNM's 360W power supply is slightly higher - 6.6A. But it is also not specified by XGIMI, what voltage drop is permissible. 
+
+Length of cable from power brick to projector is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
 # Measurements
 
@@ -294,3 +300,5 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * List EDID from projector via OSMC Vero V.
 
 * measurements for difference in optics.
+
+* Test compatibility with Sofabaton U2
