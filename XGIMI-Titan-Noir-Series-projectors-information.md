@@ -69,7 +69,7 @@ TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digita
 SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
 
 The SST DMD still has the 
-DLP signature' 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)).
+DLP signature' 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)). Also [realHcD](https://www.avsforum.com/posts/64570962/).
 
 ### Dual Iris
 
