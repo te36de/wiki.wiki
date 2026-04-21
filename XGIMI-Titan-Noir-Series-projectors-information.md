@@ -141,13 +141,25 @@ On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-S
 
 ## Mechanical
 
-* The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
-
 * Proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
 
-## Electrical
+## Air flow and projector placement
 
-### Power Brick
+[Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support:
+
+![](https://www.avsforum.com/attachments/xgimi-jpg.3901668/)
+
+* Air intake: top and rear
+* Air exhaust: bottom
+* Leave 10–15 cm (4–6 inches) of space behind the projector
+* Place in a well-ventilated area
+* Do NOT install in enclosed spaces (e.g., cabinets)
+
+In addition:
+
+* The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
+
+## Power Brick and cable
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
@@ -195,9 +207,6 @@ The following even more detailed measurements from [smarthomehookup](https://www
 The f/7.0 Min Throw contrast with DBLE off of 9550 confirms the specification native contrast of 10,000 from XGIMI - albeit at a brightness of 516 lumens.
 
 He interestingly also mentions "However, I do see more compression/banding artifacts at min throw than max, mostly noticeable on f/5.5 and f/7.0, but occasionally on the more open iris levels. It just goes to show how incredibly complicated this system actually is...".
-
-
-
 
 ### Contrast at different ADL levels
 
