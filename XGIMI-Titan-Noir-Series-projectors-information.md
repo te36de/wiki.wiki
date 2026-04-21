@@ -2,7 +2,7 @@
 
 ## Models
 
-Like the prior XGIMI Horizon 20 (H20) series, the Titan Noir (TN) series of products has three models: The Titan Noir (base model), the Titan Noir Pro and the Titan Noir Max.
+Like the prior XGIMI Horizon 20 (H20) series, the Titan Noir (TN) series of products has three models: The Titan Noir (TNB - base model), the Titan Noir Pro (TNP)  and the Titan Noir Max (TNM).
 
 The only difference between these three models are 
 
@@ -16,9 +16,9 @@ The only difference between these three models are
 
 Titan Noir series projectors have an RGB laser engine with the number of laser modules depending on the model.
 
-* Number of RGB laser modules: 30 (base), 40 (pro), 50 (max).
-* ISO brightness: 4800, (base) 6000 (pro), 7000 (max).
-* native contrast of 7000:1 (base), 8000:1 (pro), 10,000:1 (max)
+* Number of RGB laser modules: 30 (Base), 40 (Pro), 50 (Max).
+* ISO brightness: 4800, (Base) 6000 (Pro), 7000 (Max).
+* native contrast of 7000:1 (Base), 8000:1 (Pro), 10,000:1 (Max)
 
 Numbers from xgimi.com.
 
@@ -191,6 +191,8 @@ The following even more detailed measurements from [smarthomehookup](https://www
 | Max Throw (1.0x) | 3714 | 3414 | 2726 | 1755 | 818 | 2769 |
 | Mid Throw (1.5x) | 3924 | 3029 | 2410 | 1632 | 788 | 2846 |
 | Min Throw (2.0x) | 3991 | 3426 | 2506 | 1308 | 516 | 2846 |
+
+The f/7.0 Min Throw contrast with DBLE off of 9550 confirms the specification native contrast of 10,000 from XGIMI - albeit at a brightness of 516 lumens.
 
 He interestingly also mentions "However, I do see more compression/banding artifacts at min throw than max, mostly noticeable on f/5.5 and f/7.0, but occasionally on the more open iris levels. It just goes to show how incredibly complicated this system actually is...".
 
