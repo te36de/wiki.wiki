@@ -1,5 +1,6 @@
-## 
+## Firmware versions
 
+[NeeNee5157](https://www.avsforum.com/posts/64528485/) lists the firmware versions, when they where published and what features they brought. It also confirms 4 years of firmware upgrade support for H20.
 
 ### Power supply and connector
 
