@@ -208,6 +208,8 @@ The f/7.0 Min Throw contrast with DBLE off of 9550 confirms the specification na
 
 He interestingly also mentions "However, I do see more compression/banding artifacts at min throw than max, mostly noticeable on f/5.5 and f/7.0, but occasionally on the more open iris levels. It just goes to show how incredibly complicated this system actually is...".
 
+He also says: "For perspective, to get to just 4300:1 native contrast with my test pattern the VMAX needs to be on iris 6 where it has 1300lm, so the Titan Noir Max is 2.3x brighter while achieving slightly higher native contrast." (smarthomehookup)[https://www.avsforum.com/posts/64569968/].
+
 ### Contrast at different ADL levels
 
 A measurement of the contrast of the TNM at different Average Display Luminance (ADL) was done by @realHcD. It is using the likely best setting of the TNM, dynamic iris:
