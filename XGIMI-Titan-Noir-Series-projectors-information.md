@@ -1,30 +1,52 @@
 # Specs
 
+## Models
+
+Like the prior XGIMI Horizon 20 (H20) series, the Titan Noir (TN) series of products has three models: The Titan Noir (base model), the Titan Noir Pro and the Titan Noir Max.
+
+The only difference between these three models are 
+
+* The number of lasers, impacting brightness, contrast and power consumption.
+* The quality of the optics, Pro and Max have the same higher quality "red ring" optics.
+* The price.
+
 ## Optics
 
 ### Lasers
 
-Numbers for Titan Noir (base model), Pro and Max:
+Titan Noir series projectors have an RGB laser engine with the number of laser modules depending on the model.
 
-* Number of RGB laser modules: 30, 40, 50.
-* ISO brightness: 4800, 6000, 7000
-* native contrast of 7000:1, 8000:1, 10,000:1 (from xgimi.com).
+* Number of RGB laser modules: 30 (base), 40 (pro), 50 (max).
+* ISO brightness: 4800, (base) 6000 (pro), 7000 (max).
+* native contrast of 7000:1 (base), 8000:1 (pro), 10,000:1 (max)
 
-THE NUMBER OF LASERS (AND RESULTING DIFFERENCE IN MAX POWER CONSUMPTION) ARE SEEMINGLY THE ONLY DIFFERENCES BETWEEN THE THREE TITAN NOIR MODELS!
+Numbers from xgimi.com.
+
+#### Laser brightness
+
+Laser brightness can be configured for a value from 1..10 as well as one additional power boost level.
+
+Brightness may be limited on higher f-stop settings of the dual iris. Higher aperture setting such as f7 may limit brightness to 7, likely to protect the aperture from overheating [Lawguy](https://www.avsforum.com/posts/64563223/).
 
 ### Optical Engine
 
 The optical engine and lens assembly are sealed. This effectively prevents dust ingress and ensures long-term image stability without maintenance concerns. [Yoyo](https://www.avsforum.com/posts/64560061/).
 
-### Zoom
+Projectors without sealed optical engines can have for example problems with dust settling on internal optical parts causing irreparable "dust blobs" visible on screen ([Epson Dust Blob removal](https://www.avsforum.com/threads/dust-blob-removal-for-epson-4000-4010-4040-4050-5040-5050-6040-6050.3268851)). 
 
-Much better throw ratio: 0.98:1 - 2.00:1, compared to 1.2:1 – 1.5:1 for the H20 series.
+#### Lenses
 
-The throw ratio was confirmed by [Alex Luxia Brancale](https://alexlucianobrancale.wordpress.com) in his preview. The following image is also from his preview.
+Titan Noir Pro and Titan Noir Max have so-called "red ring" optical elements (lenses) that XGIMI claims to have better resolution, e.g.: are sharper than the optics on the Titan Noir (base model). In a comparison of H20 base, pro and max which have the same type of optical differentiation, [The Hook Up](https://www.youtube.com/thehookup) calls those (H20 series) red ring lenses "a significant upgrade over the H20 base - these are noticeably sharper" ([[https://youtu.be/1bgx841ENRc?t=52]]). No explicit comparative measurements for TN models of those lenses are known at the time of this writing.
+
+#### Zoom
+
+TN has much larger throw ratio: 0.98:1 - 2.00:1, compared to 1.2:1 – 1.5:1 for the H20 series, allowing for much more flexible positioning.
+
+The specified throw ratio was confirmed by [Alex Luxia Brancale](https://alexlucianobrancale.wordpress.com) in his preview. The following image is also from his preview.
 
 ![Titan Noir Zoom image from Alex Lucia Brancale](https://alexlucianobrancale.wordpress.com/wp-content/uploads/2026/04/distanza.png)
 
-### Lens Shift Range
+#### Lens Shift Range
 
 Vertical lens shift range: 130%, horizontal shift range: 50%. Improved from 120%, 45% on H20 series ([us.xgimi.com](https://us.xgimi.com/pages/horizon-20-max)).
 
@@ -38,17 +60,34 @@ Note that XGIMI is reporting this lens shift range as ±130%, Horizontal ±50% (
 
 This way to specify lens shift by XGIMI is inconsistent with how other manufacturers are using the ±% terminology. For those other manufacturers like Epson, Sony or JVC, a lens shift of ±100% is a lens shift range of 200%. Unfortunately, Valerion seemingly started toreporting the lens shift range as ±%, which is likely why XGIMI is following suit, so both XGIMI/Valerion official  ±N% numbers must be divided by 2 before being compaarable by those of other manufacturers. This has (at the time of writing this) happened for example for Valerion projectors on projectorcentral, but not for XGIMI TNM.
 
-TNM Lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
+TNM lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
 
-### Digital Mirror Engine
+#### Digital Mirror Engine
 
-TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digital Mirror Device (DMD) chip (0.47"), whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness through better heat dissipation. SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
+TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digital Mirror Device (DMD) chip (0.47"), whereas H20 still uses the older 'TRP' DMD chip generation. SST is designed to support higher brightness through better heat dissipation (up to 7000 lumens according to TI, so TNM uses the maximum lumens supported by its DMD).
 
-The SST DMD still has the signature 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)).
+SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
 
-### DLPC, rolling buffer
+The SST DMD still has the 
+DLP signature' 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)).
 
-Like H20, TN uses a new TI DLP Controller (DLPC) chip from the 84x5 series, which relies on the use of rolling-buffer as opposed to double buffer and buffer flipping on the prior DLPC chips from TI. For TRP DMD chips, the use of this new, rolling-buffer DLPC was optional, Valerion Max uses a traditional DLPC, H20 uses the rolling-buffer DLPC. For SST DMD chips, TI seems to only support rolling-buffer DLPC though.
+### Dual Iris
+
+TN includes a dual mechanical iris system, whereas H20 did have no iris. One iris is between the laser module and the DMD, the other iris is between the DMD and the screen. 
+
+The iris' can be configured statically for one out of five aperture steps. Each further step closes the iris' a bit more, therefore increasing contract because of the reduction in stray light, while simultaneously reducing brightness. Alternative, the iris can be set to dynamic, in which case it will dynamically open and close at the speed of msec based on image analysis.
+
+This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
+
+The dual iris can be manually set to a fixed aperture of f/2.0, f/3.0, f/4.0, f/5.5 or f/7.0. In f/2.0, the brightness is highest, but contrast is lowest. In f/7.0, brightness is lowest and contrast highest. See measurement section below. In addition, there is a dynamic iris setting option in which the projector will automatically adjust the iris between f/3.0 and f/5.5 based on image content: for brighter image content, the iris will be opened towards f/3.0, for darker content, it will be closed down towards f/5.5.
+
+All iris settings can be combined with DBLE (Dynamic Black Level Enhancement), further increasing contrast.
+
+### Electronics
+
+#### DLPC, rolling buffer
+
+Like H20, TN uses a new TI DLP Controller (DLPC) chip from the 84x5 series. It should be the 8455 because that is the only one supporting the SST DMD. It relies on the use of rolling-buffer as opposed to double buffer and buffer flipping on the prior DLPC chips from TI. For TRP DMD chips, the use of this new, rolling-buffer DLPC was optional, Valerion Max uses a traditional DLPC, H20 introduced the the rolling-buffer DLPC. For SST DMD chips, TI seems to only support rolling-buffer DLPC though.
 
 Rolling buffer is the method by which especially gaming LCD achieve lowest latency. The display is updated line-by-line sequentially from the rolling buffer, lagging often only a few lines the just arriving HDMI signal of the same frequency. Latency can therefore be reduced from the frame interval (such as 16.6msec for a 60fps video signal) to as low as 1 msec.
 
@@ -56,7 +95,7 @@ For DLP systems, the use of a rolling buffer causes new challenges because unlik
 
 XGIMI has annunced to minimize/solve this rolling-buffer "color-tearing" / "screen-tearing" through a firmware upgrade on H20, and it is assumed (TBD), that FCS firmware on TN also resolves this issue ([Yoyo](https://www.avsforum.com/posts/64560061/)): "We have successfully resolved the screen tearing issue, ensuring a smooth, seamless visual experience across all content sources".
 
-#### Tearing / Color fringing
+#### Tearing / Color fringing because of rolling buffers
 
 [Capek](https://www.avsforum.com/posts/64566961/) summary of viewing experience comparison TNM vs. H20 for the roling-buffer introduced color tearing/fringing issues.
 
@@ -68,12 +107,7 @@ The iris' can be configured statically for one out of five aperture steps. Each 
 
 This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
 
-## Laser brightness
-
-Laser brightness can be configured for a value from 1..10 as well as one additional power boost.
-
-Brightness may be limited on higher f-stop settings, such as f7 may limit brightness to 7 to protect the aperture from overheating [Lawguy](https://www.avsforum.com/posts/64563223/).
-## Video
+## Video processing
 
 ### 3D Support
 
@@ -89,7 +123,7 @@ Note that HDMI1.4b, which specified the 3D video formats to be supported for TV 
 
 On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-Side (SBS) are supported at 60fps and full HD resolution (1920x1080). Up to 60fps at FullHD resolution specifically enabled stereoscopic 3D gaming (where 24fps is too low for fluid game play). This still is TBD tested on TN.
 
-## Common Specs
+## Other Specs
 
 * Lens memory, via future OTA update ((Yoyo)[https://www.avsforum.com/posts/64560088/])
 
@@ -122,21 +156,46 @@ is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
 # Measurements
 
-## Contrast
+## Contrast and Brightness
 
 ### Contrast versus laser brightness
 
-Brightness brightness and contrast at F2 (brightest iris setting) for different laser brightness settings, 10...1:
+Brightness and contrast at F2 (brightest iris setting) for different laser brightness settings, 10...1:
 
 ![](https://www.avsforum.com/attachments/1776582862592-png.3901038/) From [@alexlucianobrancale](https://www.avsforum.com/posts/64567749/).
 
-If brightness 10 is 100% brightness, it linearly goes down to 37% at brightness 1. Contrast stays very much the same across that whole brightness range. Therefore the TNM does allow to be tuned down from its max brightness  when needed for smaller screens without loss of contrast.
+Summary: if brightness 10 is 100% brightness, it linearly goes down to 37% at brightness 1. Contrast stays very much the same across that whole brightness range. Therefore the TNM does allow to be tuned down from its max brightness  when needed for smaller screens without loss of contrast.
 
 ### Contrast versus Iris and Zoom setting
 
 The above contrast versus brightness gives pretty much the worst possible contrast because it uses the highest aperture (most open iris). The following table shows how contrast increases with higher apertures as well when adding dynamic iris and DBLE settings:
 
 ![](https://www.avsforum.com/attachments/1776688732086-jpeg.3901507) From [@alexlucianobrancale](https://www.avsforum.com/posts/64569443/).
+
+### Contrast and Brightness for different aperture with/without DBLE
+
+The following even more detailed measurements from [smarthomehookup](https://www.avsforum.com/posts/64569930/) show contrast and brightness without and with DBLE:
+
+| Iris Setting | f/2.0 | f/3.0  | f/4.0 | f/5.5  | f/7.0  | Dynamic |
+| ------------ | ----- | ------ | ----- | ------ | ------ | ------- |
+| Contrast  (THU Test Pattern) |   |   |   |   |   |  |
+| DBLE OFF |   |   |   |   |   |  |
+| Max Throw (1.0x) | 2866 | 3832 | 4206 | 5909 | 6733 | 6215 |
+| Mid Throw (1.5x) | 2423 | 4878 | 5950 | 7112 | 8343 | 6023 |
+| Min Throw (2.0x) | 1813 | 3477 | 5016 | 8075 | 9550 | 5405 |
+| DBLE ON |   |   |   |   |   |  |
+| Max Throw (1.0x) | 8874 | 11990 | 13473 | 18443 | 20200 | 18664 |
+| Mid Throw (1.5x) | 8011 | 16029 | 19911 | 24320 | 29500 | 17675 |
+| Min Throw (2.0x) | 6071 | 11754 | 15458 | 24450 | 32633 | 16131 |
+| Brightness (lumens) |   |   |   |   |   |  |
+| Max Throw (1.0x) | 3714 | 3414 | 2726 | 1755 | 818 | 2769 |
+| Mid Throw (1.5x) | 3924 | 3029 | 2410 | 1632 | 788 | 2846 |
+| Min Throw (2.0x) | 3991 | 3426 | 2506 | 1308 | 516 | 2846 |
+
+He interestingly also mentions "However, I do see more compression/banding artifacts at min throw than max, mostly noticeable on f/5.5 and f/7.0, but occasionally on the more open iris levels. It just goes to show how incredibly complicated this system actually is...".
+
+
+
 
 ### Contrast at different ADL levels
 
@@ -209,3 +268,5 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * Noise levels at different brightnesses [[https://www.avsforum.com/posts/64567753/]].
 
 * List EDID from projector via OSMC Vero V.
+
+* measurements for difference in optics.
