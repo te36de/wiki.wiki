@@ -30,6 +30,10 @@ Brightness may be limited on higher f-stop settings of the dual iris. Higher ape
 
 With DBLE enabled, laser brightness can only be configured at f-stops up to and including 4.0, but not for higher f-stop or dynamic iris (FenceMan)[https://www.avsforum.com/posts/64570979/].
 
+#### Speckle reduction
+
+"A multi-wavelength laser array, half-wave plate, static diffuser, and dynamic diffuser (LSR) work together to reduce speckle through four approaches: spectral broadening, polarization control, static scattering, and dynamic scattering. The system has passed SGS Low Speckle and Low Color Fringing (chromatic abberation) A+ certification tests. (Certification numbers will be updated at a later stage)" [Yoyo](https://www.avsforum.com/goto/post?id=64573565).
+
 ### Optical Engine
 
 The optical engine and lens assembly are sealed. This effectively prevents dust ingress and ensures long-term image stability without maintenance concerns. [Yoyo](https://www.avsforum.com/posts/64560061/).
@@ -146,8 +150,6 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 * The TITAN Black models support adaptive ambient light output, meaning they are equipped with an ambient light sensor that automatically adjusts the brightness according to the environment. [Crazykingpin](https://www.avsforum.com/posts/64549745/). 
 
 * DBLE can be activated at all brightness levels, from 1 to 10 [Crazykingpin](https://www.avsforum.com/posts/64549745/). On H20, DBLE forced brightness level 10.
-
-* TITAN Black series has undergone SGS testing for low speckle and low chromatic aberration., reaching A+ level [Crazykingpin](https://www.avsforum.com/posts/64549745/).
 
 ## Mechanical
 
