@@ -169,6 +169,8 @@ In addition:
 
 * The desk stand are removable. However, when placing the projector on a table, the stand must be installed to ensure proper airflow through the bottom vents. ([XGIMI Yoyo](https://www.avsforum.com/posts/64560102/))
 
+* [Yoyo](https://www.avsforum.com/posts/64554052/) says: "The decorative openings on the top panel also contribute partially to air intake, further supporting overall cooling efficiency.". [JonnyVee](https://www.avsforum.com/posts/64573051/) says "when looking through the opening (of the top panel opening) its completely blocked by the HDMI board. An inch of clearance will be fine".  Therefore, it may be a good option to put the TN upside down on a table with just some sufficient distance feets, therefore levering also natural convection - as long as rear air intake and then top air exhaust have both enough clearance.
+
 ## Power Brick and cable
 
 Power brick is 
