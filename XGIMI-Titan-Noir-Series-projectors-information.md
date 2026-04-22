@@ -28,6 +28,8 @@ Laser brightness can be configured for a value from 1..10 as well as one additio
 
 Brightness may be limited on higher f-stop settings of the dual iris. Higher aperture setting such as f7 may limit brightness to 7, likely to protect the aperture from overheating [Lawguy](https://www.avsforum.com/posts/64563223/).
 
+With DBLE enabled, laser brightness can only be configured at f-stops up to and including 4.0, but not for higher f-stop or dynamic iris (FenceMan)[https://www.avsforum.com/posts/64570979/].
+
 ### Optical Engine
 
 The optical engine and lens assembly are sealed. This effectively prevents dust ingress and ensures long-term image stability without maintenance concerns. [Yoyo](https://www.avsforum.com/posts/64560061/).
