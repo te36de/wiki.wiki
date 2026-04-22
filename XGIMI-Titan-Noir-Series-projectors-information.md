@@ -214,7 +214,14 @@ The f/7.0 Min Throw contrast with DBLE off of 9550 confirms the specification na
 
 He interestingly also mentions "However, I do see more compression/banding artifacts at min throw than max, mostly noticeable on f/5.5 and f/7.0, but occasionally on the more open iris levels. It just goes to show how incredibly complicated this system actually is...".
 
-He also says: "For perspective, to get to just 4300:1 native contrast with my test pattern the VMAX needs to be on iris 6 where it has 1300lm, so the Titan Noir Max is 2.3x brighter while achieving slightly higher native contrast." (smarthomehookup)[https://www.avsforum.com/posts/64569968/].
+He also says: "For perspective, to get to just 4300:1 native contrast with my test pattern the VMAX needs to be on iris 6 where it has 1300lm, so the Titan Noir Max is 2.3x brighter while achieving slightly higher native contrast." [smarthomehookup](https://www.avsforum.com/posts/64569968/).
+
+With respect to the unexpected lower contrast at higher tele and higher f-stops, [alexlucianobranca](https://www.avsforum.com/posts/64569220/) asked XGIMI and got the following response: 
+"Regarding the anomaly in on/off contrast between zoom positions
+The minimum aperture limit of the lens varies with the zoom position. For example:
+At TR 1.0 (WIDE), the lens can close down to f/7.0.
+At TR 2.0 (TELE), the minimum aperture achievable is f/4.1.
+This difference in the smallest possible aperture can affect the contrast measurement, especially at mid-to-high f‑numbers (f/2‑f/7 in your graph), explaining why TELE may show lower on/off contrast than MEDIUM or WIDE."
 
 ### Contrast at different ADL levels
 
