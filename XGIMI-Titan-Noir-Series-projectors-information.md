@@ -123,6 +123,14 @@ Note that HDMI1.4b, which specified the 3D video formats to be supported for TV 
 
 On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-Side (SBS) are supported at 60fps and full HD resolution (1920x1080). Up to 60fps at FullHD resolution specifically enabled stereoscopic 3D gaming (where 24fps is too low for fluid game play). This still is TBD tested on TN.
 
+## Remote control
+
+TN can be paired with additional Bluetooth remotes beside its original one. For example, a Sofabaton U2 can be paired with it, which is a programmable remote control supporting programmable bluetooth. However no one seem to have figured out if/how one could power-on the TN from such a third-party bluetooth remote.
+
+TN will recognize an RS232/USB adapter when connected to one of its USB ports and then offer remote control via the serial port [RS232 control](https://helpcenter.xgimi.com/hc/en-gb/articles/56722563145369-How-do-I-use-RS232-control-on-the-TITAN-Noir-Series-projector). Note that the command set also supports reading temperature warnings from the projector.
+
+TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-How-do-I-enable-HDMI-CEC-on-the-TITAN-Noir-Series-projector)
+
 ## Other Specs
 
 * Lens memory, via future OTA update ((Yoyo)[https://www.avsforum.com/posts/64560088/])
