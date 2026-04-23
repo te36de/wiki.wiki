@@ -121,6 +121,16 @@ This ... "Dual Iris system has been developed  to deliver significantly improved
 
 ## Video processing
 
+### HDMI ports
+
+XGIMI Titan Noir has 3 HDMI ports. Their speeds are supporting up to 4k@60 and 1080p@240, so they require olnly HDMI 2.0 speed cables (18Gbps). However, several HDMI 2.1 features are supported/used by TN projectors:
+
+* VRR (Variable Refresh Rate)
+* ALLM (Auto Low Latency Mode)
+* eARC (on HDMI 1 only)
+
+From [FAQ](https://helpcenter.xgimi.com/hc/en-gb/articles/56616806687641-Does-the-TITAN-Noir-Series-support-HDMI-2-1).
+
 ### Auto-aspect lens switching
 
 As of 04/2026, XGIMI seems to have planned the feature that the TN projectors should be able to automatically zoom between a 16:9 and 21:9 setup based on the aspect ratio of the received video signal [NeeNee5157](https://www.avsforum.com/posts/64574743/).
