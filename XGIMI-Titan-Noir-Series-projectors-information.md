@@ -139,6 +139,10 @@ Note that HDMI1.4b, which specified the 3D video formats to be supported for TV 
 
 On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-Side (SBS) are supported at 60fps and full HD resolution (1920x1080). Up to 60fps at FullHD resolution specifically enabled stereoscopic 3D gaming (where 24fps is too low for fluid game play). This still is TBD tested on TN.
 
+#### Passive 3D
+
+"Our projector is not designed to support passive 3D setups, and the light it emits does not have a polarized output" [Yoyo](https://www.avsforum.com/posts/64575153/).
+
 ## Remote control
 
 TN can be paired with additional Bluetooth remotes beside its original one. For example, a Sofabaton U2 can be paired with it, which is a programmable remote control supporting programmable bluetooth. However no one seem to have figured out if/how one could power-on the TN from such a third-party bluetooth remote.
