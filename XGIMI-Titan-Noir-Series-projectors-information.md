@@ -1,3 +1,7 @@
+# Disclaimer
+
+The information on this page is primarily collected from information taken from AVSforum discussions or reviews. All such information is attributed with their source. Information not attributed is contributed by the authors of this article. You are welcome to help improve this documents content. You can leave issues in the wiki or ask to be added as a contributor to the repo/wiki (@te36 on AVSforum).
+
 # Specs
 
 ## Models
@@ -85,7 +89,9 @@ The iris' can be configured statically for one out of five aperture steps. Each 
 
 This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
 
-The dual iris can be manually set to a fixed aperture of f/2.0, f/3.0, f/4.0, f/5.5 or f/7.0. In f/2.0, the brightness is highest, but contrast is lowest. In f/7.0, brightness is lowest and contrast highest. See measurement section below. In addition, there is a dynamic iris setting option in which the projector will automatically adjust the iris between f/3.0 and f/5.5 based on image content: for brighter image content, the iris will be opened towards f/3.0, for darker content, it will be closed down towards f/5.5.
+The dual iris can be manually set to a fixed aperture of f/2.0, f/3.0, f/4.0, f/5.5 or f/7.0. In f/2.0, the brightness is highest, but contrast is lowest. In f/7.0, brightness is lowest and contrast highest. See measurement section below. 
+
+In addition to fixed iris settings, there is a dynamic iris setting option in which the projector will automatically adjust the iris between f/3.0 and f/5.5 based on image brightness: for brighter image content, the iris will be opened towards f/3.0, for darker content, it will be closed down towards f/5.5. Upon changes of image brightness, the dynamic iris transition time is about 1.3 seconds [XGIMI Tech](https://www.avsforum.com/posts/64575119/).
 
 All iris settings can be combined with DBLE (Dynamic Black Level Enhancement), further increasing contrast.
 
@@ -157,9 +163,17 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 ## Mechanical
 
-* Proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
+### Variants
 
-## Air flow and projector placement
+"We will have a wood-finished version in Germany as an offline channel-specific version. However, that's not going to be an ideal method for US consumers. But don't be surprised if you see someone carrying that version later." [NeeNee5157](https://www.avsforum.com/posts/64574759/)
+
+"China will have its own version with a similar look. However, none of the Chinese versions will work outside the China mainland." [NeeNee5157](https://www.avsforum.com/posts/64574763/).
+
+### Ceiling mount interface
+
+TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
+
+### Air flow and projector placement
 
 [Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support:
 
@@ -177,7 +191,7 @@ In addition:
 
 * [Yoyo](https://www.avsforum.com/posts/64554052/) says: "The decorative openings on the top panel also contribute partially to air intake, further supporting overall cooling efficiency.". [JonnyVee](https://www.avsforum.com/posts/64573051/) says "when looking through the opening (of the top panel opening) its completely blocked by the HDMI board. An inch of clearance will be fine".  Therefore, it may be a good option to put the TN upside down on a table with just some sufficient distance feets, therefore levering also natural convection - as long as rear air intake and then top air exhaust have both enough clearance.
 
-## Power Brick and cable
+## Electrical
 
 Power brick is 
 [[ 54V, 360W |https://www.avsforum.com/posts/64554638/ ]].
@@ -189,6 +203,10 @@ Note that this non-support is unlike Valerion, which is permitting this, as long
 Some considerations: Valerion Max power supply is 36V, 5A, so the theoretical power consumption - and hence current and voltage drop of TNM's 360W power supply is slightly higher - 6.6A. But it is also not specified by XGIMI, what voltage drop is permissible. 
 
 Length of cable from power brick to projector is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
+
+## Support
+
+Four year support cycle for firmware [XGIMI Tech](https://www.avsforum.com/posts/64575145/).
 
 # Measurements
 
