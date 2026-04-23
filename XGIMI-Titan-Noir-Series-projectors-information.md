@@ -125,6 +125,10 @@ This ... "Dual Iris system has been developed  to deliver significantly improved
 
 As of 04/2026, XGIMI seems to have planned the feature that the TN projectors should be able to automatically zoom between a 16:9 and 21:9 setup based on the aspect ratio of the received video signal [NeeNee5157](https://www.avsforum.com/posts/64574743/).
 
+### Anamorphic lens support
+
+XGIMI has no plans to support firmware extensions for anamorphic lens (anamorphic aspect ratio) (ENOREF), but at least on user has managed to use the TNM together with a video pre-processor and anamophic lens to make it work [[RapalloAV](https://www.avsforum.com/members/rapalloav.7932201/)](https://www.avsforum.com/posts/64574565/).
+
 ### Frame rate support
 
 TN operates normally in 60fps for 4k content and at 240fps for 1080p content.
