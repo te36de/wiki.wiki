@@ -208,9 +208,11 @@ Some considerations: Valerion Max power supply is 36V, 5A, so the theoretical po
 
 Length of cable from power brick to projector is [[ 120 cm | https://www.avsforum.com/posts/64555930/ ]].
 
-## Support
+## Support and Warranty
 
 Four year support cycle for firmware [XGIMI Tech](https://www.avsforum.com/posts/64575145/).
+
+[For Kickstarter purchases] "XGIMI offers a 2-year warranty for the Titan Noir Series, covering defects in materials and workmanship under normal use. The warranty period starts from the original purchase date (or longer if required by local laws). To ensure your warranty coverage, we recommend registering your product as soon as you receive it via our Warranty Registration page. We are committed to supporting our customers and will continue to provide assistance throughout your product’s lifecycle. Our after-sales service includes technical support, mail-in service options where applicable, and other solutions to help resolve any issues you may encounter. If you need help with a warranty claim or have any questions, please feel free to contact us at [advanced-support@xgimi.com](mailto:advanced-support@xgimi.com)." [Yoyo](https://www.avsforum.com/posts/64575193/)
 
 # Measurements
 
