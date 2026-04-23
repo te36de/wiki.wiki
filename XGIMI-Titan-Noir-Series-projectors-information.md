@@ -1,6 +1,6 @@
 # Disclaimer
 
-The information on this page is primarily collected from information taken from AVSforum discussions or reviews. All such information is attributed with their source. Information not attributed is contributed by the authors of this article. You are welcome to help improve this documents content. You can leave issues in the wiki or ask to be added as a contributor to the repo/wiki (@te36 on AVSforum).
+The information on this page is primarily collected from information taken from AVSforum discussions or reviews. All such information is attributed with their source. Information not attribu4 ted is contributed by the authors of this article. You are welcome to help improve this documents content. You can leave issues in the wiki or ask to be added as a contributor to the repo/wiki (@te36 on AVSforum).
 
 # Specs
 
@@ -187,7 +187,7 @@ TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([X
 
 ### Air flow and projector placement
 
-[Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support:
+[Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support (now also an official [FAQ](https://helpcenter.xgimi.com/hc/en-gb/articles/56723297298329-What-are-the-ventilation-and-installation-requirements-of-the-TITAN-Noir-Series):
 
 ![](https://www.avsforum.com/attachments/xgimi-jpg.3901668/)
 
