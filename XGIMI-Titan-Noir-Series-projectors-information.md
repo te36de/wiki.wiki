@@ -197,6 +197,8 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
 
+[grendelrt](https://www.avsforum.com/posts/64574831/) posted a photo of the TNM bottom with measurements for the positions of the screw holes. Note that the internal fan is in the bottom left.
+
 ### Air flow and projector placement
 
 [Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support (now also an official [FAQ](https://helpcenter.xgimi.com/hc/en-gb/articles/56723297298329-What-are-the-ventilation-and-installation-requirements-of-the-TITAN-Noir-Series):
