@@ -131,6 +131,8 @@ XGIMI Titan Noir has 3 HDMI ports. Their speeds are supporting up to 4k@60 and 1
 
 From [FAQ](https://helpcenter.xgimi.com/hc/en-gb/articles/56616806687641-Does-the-TITAN-Noir-Series-support-HDMI-2-1).
 
+Note that [xfsbikerhcjcx](https://www.avsforum.com/posts/64574649/) reports: "HDMI 3 is definitely 2.1, 444 12bit RGB 4k/60hz would not be possible otherwise. Not sure about the eARC HDMI 1 port." - so TN may support more than what is promised by XGIMI.
+
 ### Auto-aspect lens switching
 
 As of 04/2026, XGIMI seems to have planned the feature that the TN projectors should be able to automatically zoom between a 16:9 and 21:9 setup based on the aspect ratio of the received video signal [NeeNee5157](https://www.avsforum.com/posts/64574743/).
