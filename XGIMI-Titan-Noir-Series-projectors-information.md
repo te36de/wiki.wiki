@@ -32,7 +32,7 @@ Laser brightness can be configured for a value from 1..10 as well as one additio
 
 Brightness may be limited on higher f-stop settings of the dual iris. Higher aperture setting such as f7 may limit brightness to 7, likely to protect the aperture from overheating [Lawguy](https://www.avsforum.com/posts/64563223/).
 
-With DBLE enabled, laser brightness can only be configured at f-stops up to and including 4.0, but not for higher f-stop or dynamic iris (FenceMan)[https://www.avsforum.com/posts/64570979/].
+With DBLE enabled, laser brightness can only be configured at f-stops up to and including 4.0, but not for higher f-stop or dynamic iris [FenceMan](https://www.avsforum.com/posts/64570979/).
 
 #### Speckle reduction
 
@@ -66,9 +66,9 @@ This maximum vertical lens shift range is only possible without horizontal lens 
 
 When using both vertical and horizontal lens shift, the sum of both is simply limited so that the image still i within the space of the circular lens. This is common to how all projectors handle lens shift. Horizontal lens shift is always percentage wise because the image is 16:9: The image takes up more horizontal lens space than vertical.
 
-Note that XGIMI is reporting this lens shift range as ±130%, Horizontal ±50% ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/), ([XGIMI Yoyo](https://www.avsforum.com/posts/64560078/))). 
+Note that XGIMI is reporting this lens shift range as ±130%, Horizontal ±50%  - with ±!([Yoyo](https://www.avsforum.com/posts/64560078/). 
 
-This way to specify lens shift by XGIMI is inconsistent with how other manufacturers are using the ±% terminology. For those other manufacturers like Epson, Sony or JVC, a lens shift of ±100% is a lens shift range of 200%. Unfortunately, Valerion seemingly started toreporting the lens shift range as ±%, which is likely why XGIMI is following suit, so both XGIMI/Valerion official  ±N% numbers must be divided by 2 before being compaarable by those of other manufacturers. This has (at the time of writing this) happened for example for Valerion projectors on projectorcentral, but not for XGIMI TNM.
+This (±) way to specify lens shift by XGIMI is inconsistent with how other manufacturers are using the ±% terminology. For those other manufacturers like Epson, Sony or JVC, a lens shift of ±100% is a lens shift range of 200%. Unfortunately, Valerion seemingly started toreporting the lens shift range as ±%, which is likely why XGIMI is following suit, so both XGIMI/Valerion official  ±N% numbers must be divided by 2 before being compaarable by those of other manufacturers. This has (at the time of writing this) happened for example for Valerion projectors on projectorcentral, but not for XGIMI TNM.
 
 TNM lens shift calculator, see also [this post](https://www.avsforum.com/posts/64563053/).
 
@@ -79,7 +79,7 @@ TN series uses the new, Texas Instruments (TI) so-called 'SST' generation Digita
 SST is also designed to allow for the optical engine to better disperse of stray light and thus have improved contrast. SST also has a somewhat smaller border around the mirrors and should thus result in lower Screen Door Effect (SDE) than TRP.
 
 The SST DMD still has the 
-DLP signature' 'overscan area' around the active DMD on-screen area, no change from TRP DMD ([FenceMan](https://www.avsforum.com/posts/64563323/)). Also [realHcD](https://www.avsforum.com/posts/64570962/).
+DLP signature' 'overscan area' around the active DMD on-screen area, no change from TRP DMD - [FenceMan](https://www.avsforum.com/posts/64563323/). Also from [realHcD](https://www.avsforum.com/posts/64570962/).
 
 ### Dual Iris
 
@@ -131,7 +131,7 @@ Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing form
 
 RBE reduction is supported in conjunction with 3D playback [Yoyo](https://www.avsforum.com/posts/64561440/).
 
-At FCS, 3D decoding needs to be configured explicitly (as on H20), but only with options Top-and-Bottom or Side-by-Side. Frame Packing is recognized (automatically), when Top-and-Bottom is configured (Assumption from ([Yoyo](https://www.avsforum.com/posts/64560061/). Verification TBD.
+At FCS, 3D decoding needs to be configured explicitly (as on H20), but only with options Top-and-Bottom or Side-by-Side. Frame Packing is recognized (automatically), when Top-and-Bottom is configured (Assumption from [Yoyo](https://www.avsforum.com/posts/64560061/). Verification TBD.
 
 Automatic recognition of 3D video signal and switching is planned ([userjot](https://xgimi.userjot.com/board/p/automatic-3d-formats-detection)).
 
@@ -153,13 +153,13 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 ## Other Specs
 
-* Lens memory, via future OTA update ((Yoyo)[https://www.avsforum.com/posts/64560088/])
+* Lens memory, via future OTA update - [Yoyo](https://www.avsforum.com/posts/64560088/).
 
 * Anti-RBE with lower (dithering) noise than on Valerion Max ([XGIMI Yoyo](https://www.avsforum.com/posts/64560100/)
 
 * 24fps play back from 60fps via frame-blending: A,A,A+B,B,B - as on H20 series. Reduction of XPR refresh rate to 192Hz under discussion [XGIMI Yoyo](https://www.avsforum.com/posts/64560065/).
 
-* AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [https://www.avsforum.com/posts/64560039/](XGIMI Yoyo).
+* AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [Yoyo](https://www.avsforum.com/posts/64560039/). Note that this option (to install apk files) seems to have been withdrawn by XGIMI (no source), but it currently does not seem to work.
 
 * The TITAN Black models support adaptive ambient light output, meaning they are equipped with an ambient light sensor that automatically adjusts the brightness according to the environment. [Crazykingpin](https://www.avsforum.com/posts/64549745/). 
 
