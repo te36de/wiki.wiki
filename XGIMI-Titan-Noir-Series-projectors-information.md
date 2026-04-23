@@ -125,6 +125,12 @@ This ... "Dual Iris system has been developed  to deliver significantly improved
 
 As of 04/2026, XGIMI seems to have planned the feature that the TN projectors should be able to automatically zoom between a 16:9 and 21:9 setup based on the aspect ratio of the received video signal [NeeNee5157](https://www.avsforum.com/posts/64574743/).
 
+### Frame rate support
+
+TN operates normally in 60fps for 4k content and at 240fps for 1080p content.
+
+Initial firmware did support frame-blending for 24fps support like H20 series. Currently, work is ongoing to support native 24fps as well as 50fps [[xfsbikerhcjcx](https://www.avsforum.com/posts/64574456/).
+
 ### 3D Support
 
 Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing formats are supported. ([Yoyo](https://www.avsforum.com/posts/64560061/)). 
@@ -156,8 +162,6 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 * Lens memory, via future OTA update - [Yoyo](https://www.avsforum.com/posts/64560088/).
 
 * Anti-RBE with lower (dithering) noise than on Valerion Max ([XGIMI Yoyo](https://www.avsforum.com/posts/64560100/)
-
-* 24fps play back from 60fps via frame-blending: A,A,A+B,B,B - as on H20 series. Reduction of XPR refresh rate to 192Hz under discussion [XGIMI Yoyo](https://www.avsforum.com/posts/64560065/).
 
 * AOSP Android TV 14. No media player / apps integrated, but apps can be installed via USB stick. Hopefully great for automation tasks [Yoyo](https://www.avsforum.com/posts/64560039/). Note that this option (to install apk files) seems to have been withdrawn by XGIMI (no source), but it currently does not seem to work.
 
