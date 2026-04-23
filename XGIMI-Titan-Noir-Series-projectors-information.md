@@ -351,3 +351,5 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * measurements for difference in optics.
 
 * Test compatibility with Sofabaton U2
+
+* Test USB Keyboard
