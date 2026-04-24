@@ -2,6 +2,12 @@
 
 This wiki page lists the tests and issues done with the TNM provided to me by XGIM by 04/23/2026 [te36@AVSforum].
 
+# Issues
+
+Fan Noise at lower brightnesses is louder than necessary.
+
+System display of temperature is not working.
+
 # Fan Noise
 
 [AVSpost](https://www.avsforum.com/posts/64576721/):
@@ -30,6 +36,8 @@ TNM Device Information shows 36C and never changes. This temperature display doe
 In comparison, Epson EH-TW9400 at same distance is ca. 2 dB louder in ECO mode. Projectorcentral claims 20dB for that mode, which seems to be wrong.
 
 Sound measurement with Center 322 Sound Level Meter.
+
+[Milad](https://www.avsforum.com/posts/64576797/) reports that other users have also noticed that sound level does not change between light levels.
 
 # Temperature Display 
 
