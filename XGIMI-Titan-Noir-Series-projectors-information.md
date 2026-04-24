@@ -379,3 +379,9 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * check if USB port stays up when USB serial is configured.
 
 * check if wifi is running when projector is "sleeping"
+
+* Use F7 setting as b&w movie mode: https://www.avsforum.com/posts/64576623/
+
+* DSR factors for gaming: https://www.avsforum.com/posts/64577432/
+
+* fan level: https://www.avsforum.com/posts/64577465/
