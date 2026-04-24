@@ -375,3 +375,7 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * Test compatibility with Sofabaton U2
 
 * Test USB Keyboard
+
+* check if USB port stays up when USB serial is configured.
+
+* check if wifi is running when projector is "sleeping"
