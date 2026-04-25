@@ -153,7 +153,7 @@ Initial firmware did support frame-blending for 24fps support like H20 series. C
 
 "RGB triple-laser systems can exhibit metamerism (color mismatch under the same D65 standard). As a result, even when calibrated to D65 under the CIE 1931 2° standard (0.3127, 0.3290), the perceived white point may appear slightly cyan-tinted to the human eye, which can be less natural in viewing experience. To address this, we also provide an additional white point option that is better aligned with human visual perception. In the system settings, this is labeled as “Movie (0.314, 0.314)” (Yoyo)[https://www.avsforum.com/posts/64575289/].
 
-TBD: Can not find that setting on TNM as of V1.0.56 (04/25/2026)
+This seems to to the Professional Setings -> Color Temperature -> Movie setting [Lawguy](https://www.avsforum.com/posts/64579356/).
 
 #### HDR Dynamic Tone Mapping
 
