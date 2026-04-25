@@ -363,39 +363,3 @@ Explains new SST DMD chip used in Titan Noir Max (TNM) versus prior TRP generati
 
 XGIMI is using [xgimi.userjot.com](https://xgimi.userjot.com) to collect user wishes for features.
 
-# Possible Issues
-
-## [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/))
-
-Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
-See also: https://www.avsforum.com/posts/64560337/. Concern was originally against Titan (not Titan Noir). Reviewers could not confirm concern - Titan Noir does not seem to suffer from it ([https://www.avsforum.com/posts/64562604/]).
-
-## Thermal throttling
-
-Will TNM throttle / lower laser power when it overheats ? Is there any diagnostics for it ? Overheating could for example happen if it' set up with insufficient ventilation space.
-
-# Open Questions
-
-* What are the minimum necessary spaces for ventilation ?
-
-* Does TNM automatically set color space based on received HDR signal, e.g.: try "Avatar" (true Rec.2020 color space) versus other UHD videos. Color space should automatically be set.
-
-* Noise levels at different brightnesses [[https://www.avsforum.com/posts/64567753/]].
-
-* List EDID from projector via OSMC Vero V.
-
-* measurements for difference in optics.
-
-* Test compatibility with Sofabaton U2
-
-* Test USB Keyboard
-
-* check if USB port stays up when USB serial is configured.
-
-* check if wifi is running when projector is "sleeping"
-
-* Use F7 setting as b&w movie mode: https://www.avsforum.com/posts/64576623/
-
-* DSR factors for gaming: https://www.avsforum.com/posts/64577432/
-
-* fan level: https://www.avsforum.com/posts/64577465/
