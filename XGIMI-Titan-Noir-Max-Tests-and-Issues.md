@@ -8,6 +8,8 @@ Fan Noise at lower brightnesses is louder than necessary.
 
 System display of temperature is not working.
 
+Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB.
+
 # Fan Noise
 
 [AVSpost](https://www.avsforum.com/posts/64576721/):
@@ -45,3 +47,6 @@ Last updated: 04/24/2026, FW V1.0.56.
 
 General->About->Device-Information->Temperature always shows 36 C temperature, and does not change when changing brightness and hence power consumption between 100W (brightness 1) and 270W (brightness 10+). This temperature display hence seems to be not working.
 
+# Serial Port Power
+
+Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB. (04/24/2026/V1.0.56).
