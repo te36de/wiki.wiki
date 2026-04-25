@@ -10,7 +10,7 @@ System display of temperature is not working.
 
 Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB.
 
-# Fan Noise
+## Fan Noise
 
 [AVSpost](https://www.avsforum.com/posts/64576721/):
 
@@ -41,12 +41,53 @@ Sound measurement with Center 322 Sound Level Meter.
 
 [Milad](https://www.avsforum.com/posts/64576797/) reports that other users have also noticed that sound level does not change between light levels.
 
-# Temperature Display 
+## Temperature Display 
 
 Last updated: 04/24/2026, FW V1.0.56.
 
 General->About->Device-Information->Temperature always shows 36 C temperature, and does not change when changing brightness and hence power consumption between 100W (brightness 1) and 270W (brightness 10+). This temperature display hence seems to be not working.
 
-# Serial Port Power
+## Serial Port Power
 
 Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB. (04/24/2026/V1.0.56).
+
+# Open Questions
+
+# Possible Issues
+
+## [Color Fading]([Archaea](https://www.avsforum.com/posts/64559514/))
+
+Concern that saturated colors may be faded down in color contrast over a period of 10..15 seconds.
+See also: https://www.avsforum.com/posts/64560337/. Concern was originally against Titan (not Titan Noir). Reviewers could not confirm concern - Titan Noir does not seem to suffer from it ([https://www.avsforum.com/posts/64562604/]).
+
+## Thermal throttling
+
+Will TNM throttle / lower laser power when it overheats ? Is there any diagnostics for it ? Overheating could for example happen if it' set up with insufficient ventilation space.
+
+## Other
+
+* What are the minimum necessary spaces for ventilation ?
+
+* Does TNM automatically set color space based on received HDR signal, e.g.: try "Avatar" (true Rec.2020 color space) versus other UHD videos. Color space should automatically be set.
+
+* Noise levels at different brightnesses [[https://www.avsforum.com/posts/64567753/]].
+
+* List EDID from projector via OSMC Vero V.
+
+* measurements for difference in optics.
+
+* Test compatibility with Sofabaton U2
+
+* Test USB Keyboard
+
+* check if USB port stays up when USB serial is configured.
+
+* check if wifi is running when projector is "sleeping"
+
+* Use F7 setting as b&w movie mode: https://www.avsforum.com/posts/64576623/
+
+* DSR factors for gaming: https://www.avsforum.com/posts/64577432/
+
+* fan level: https://www.avsforum.com/posts/64577465/
+
+* White screen uniformity: https://www.avsforum.com/posts/64578755/
