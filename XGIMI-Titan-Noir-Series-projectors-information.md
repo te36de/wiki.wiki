@@ -213,6 +213,8 @@ TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([X
 
 [grendelrt](https://www.avsforum.com/posts/64574831/) posted a photo of the TNM bottom with measurements for the positions of the screw holes. Note that the internal fan is in the bottom left.
 
+[SLC1989](https://www.avsforum.com/posts/64579364/) posted dimensions of official XGIMI ceiling mount for TN.
+
 ### Air flow and projector placement
 
 [Rojolo](https://www.avsforum.com/posts/64569966/) reports the following information about air flow and projector placement from XGIMI support (now also an official [FAQ](https://helpcenter.xgimi.com/hc/en-gb/articles/56723297298329-What-are-the-ventilation-and-installation-requirements-of-the-TITAN-Noir-Series):
