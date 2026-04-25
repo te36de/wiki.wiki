@@ -147,6 +147,14 @@ TN operates normally in 60fps for 4k content and at 240fps for 1080p content.
 
 Initial firmware did support frame-blending for 24fps support like H20 series. Currently, work is ongoing to support native 24fps as well as 50fps [[xfsbikerhcjcx](https://www.avsforum.com/posts/64574456/).
 
+### Color processing
+
+#### Metamerism versus White Point
+
+"RGB triple-laser systems can exhibit metamerism (color mismatch under the same D65 standard). As a result, even when calibrated to D65 under the CIE 1931 2° standard (0.3127, 0.3290), the perceived white point may appear slightly cyan-tinted to the human eye, which can be less natural in viewing experience. To address this, we also provide an additional white point option that is better aligned with human visual perception. In the system settings, this is labeled as “Movie (0.314, 0.314)” (Yoyo)[https://www.avsforum.com/posts/64575289/].
+
+TBD: Can not find that setting on TNM as of V1.0.56 (04/25/2026)
+
 ### 3D Support
 
 Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing formats are supported. ([Yoyo](https://www.avsforum.com/posts/64560061/)). 
@@ -170,6 +178,8 @@ On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-S
 TN can be paired with additional Bluetooth remotes beside its original one. For example, a Sofabaton U2 can be paired with it, which is a programmable remote control supporting programmable bluetooth. However no one seem to have figured out if/how one could power-on the TN from such a third-party bluetooth remote.
 
 TN will recognize an RS232/USB adapter when connected to one of its USB ports and then offer remote control via the serial port [RS232 control](https://helpcenter.xgimi.com/hc/en-gb/articles/56722563145369-How-do-I-use-RS232-control-on-the-TITAN-Noir-Series-projector). Note that the command set also supports reading temperature warnings from the projector.
+
+TBD: Can not get the projector to keep powering USB ports when switched off, even though RS232 functionality is enabled (V.1.0.56, 04/24/2026).
 
 TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-How-do-I-enable-HDMI-CEC-on-the-TITAN-Noir-Series-projector)
 
