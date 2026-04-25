@@ -155,6 +155,10 @@ Initial firmware did support frame-blending for 24fps support like H20 series. C
 
 TBD: Can not find that setting on TNM as of V1.0.56 (04/25/2026)
 
+#### HDR Dynamic Tone Mapping
+
+TNM support Dynamic Tone Mapping (DTM) as a feature that can be enabled for HDR content. Its tone mapping needs to know the screen size and gain to optimally map the tone. [Javs](https://www.avsforum.com/posts/64579378/) has provided some example images and how DTM changes for different screen sizes and gains.
+
 ### 3D Support
 
 Full resolution (1920x1080) Top-and-Bottom, Side-by-Side, and Frame Packing formats are supported. ([Yoyo](https://www.avsforum.com/posts/64560061/)). 
