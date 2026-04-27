@@ -51,6 +51,10 @@ General->About->Device-Information->Temperature always shows 36 C temperature, a
 
 Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB. (04/24/2026/V1.0.56).
 
+# Incorrectly displaying test image
+
+See https://www.avsforum.com/posts/64583797/
+
 # Open Questions
 
 # Possible Issues
