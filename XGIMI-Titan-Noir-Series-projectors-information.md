@@ -207,13 +207,17 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 "China will have its own version with a similar look. However, none of the Chinese versions will work outside the China mainland." [NeeNee5157](https://www.avsforum.com/posts/64574763/).
 
-### Ceiling mount interface
+### Ceiling mounting 
 
-TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/))
+For ceiling mounting, you have to unscrew the two 'feet' constructs and attach the ceiling mount to those four screw holes. They are screwed by four M6x25 screws [realHcD](https://www.avsforum.com/posts/64582942/).
+
+TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([XGIMI Yoyo](https://www.avsforum.com/posts/64560101/)). This is because there is an exhaust fan at the bottom, and typical diagonal ceiling mount bars may cover too much of that fan to provide sufficient ventilation to the TN.
 
 [grendelrt](https://www.avsforum.com/posts/64574831/) posted a photo of the TNM bottom with measurements for the positions of the screw holes. Note that the internal fan is in the bottom left.
 
 [SLC1989](https://www.avsforum.com/posts/64579364/) posted dimensions of official XGIMI ceiling mount for TN.
+
+
 
 ### Air flow and projector placement
 
