@@ -91,3 +91,5 @@ Will TNM throttle / lower laser power when it overheats ? Is there any diagnosti
 * fan level: https://www.avsforum.com/posts/64577465/
 
 * White screen uniformity: https://www.avsforum.com/posts/64578755/
+
+* Pumping of DBLE with "oblivion" scene: https://www.avsforum.com/posts/64582375/
