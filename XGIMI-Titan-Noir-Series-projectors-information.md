@@ -258,6 +258,17 @@ Four year support cycle for firmware [XGIMI Tech](https://www.avsforum.com/posts
 
 # Measurements
 
+## Resolution and Sharpness
+
+TN projectors are so-called 4k 4x pixel shifters: They have a 1920x1080 pixel DMD which is shifted 4 times (at up to 240 fps) for each 4k frame (up to 60fps). This results in each 4k pixel to be drawn sequentially by 4 different DMD pixels and for each DMD pixel to light up 4 different 4k pixels each time. As a result of this method, TN projectors can not fully resolve full 4k pixels. However, the TN projectors achieve an very good resolution, and the TN specifically due to its optics also very good sharpness.
+
+The most often used test image to vet resolution is the ISF 4k resolution image. The procedure and results for older projectors are explained in these two articles [projectorcentral.com part 1](https://www.projectorcentral.com/Projector-Resolution-Shootout-Part-1.htm), [projectorcentral.com part 2](https://www.projectorcentral.com/Projector-Resolution-Shootout-Part-2.htm).
+
+The result for TNM looks like this for the 'tick marks' - these are 1 pixel wide black lines separated by 1 pixel wide grey lines. This is the highest resolution/contrast that 4k 4x pixel shifters can support.
+
+![](https://www.avsforum.com/attachments/20260425_170414-jpg.3904064).
+See [te36](https://www.avsforum.com/posts/64579838/) for more details.
+
 ## Contrast and Brightness
 
 ### Contrast versus laser brightness
