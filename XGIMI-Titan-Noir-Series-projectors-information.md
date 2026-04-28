@@ -326,6 +326,12 @@ A measurement of the contrast of the TNM at different Average Display Luminance 
 
 Black Lux at higher ADL increases because of stray light within the TNM optical engine (assuming the elaborate setup did manage to eliminate all room reflections). 
 
+## Rainbow Effect
+
+TN support "Rainbow Effect" (RBE) reduction, which can be enabled by configuring "Anti-RBE". Without Anti-RBE enabled, the projector displays for each 4k frame a sequence of 12 colors: R,G,B for each of the four 1080p sub-frames. With Anti-RBE enabled, it performs more flashes. Because this reduces the time for each flash, and because each flash attempts through pulse-width modulation to carry a color brightness information, shorter time per flash translates into more difficulties to carry that brightness information. This can lead to color banding. To counter the effect, dithering is applied. That too can be done incorrectly, leading to visible dithering artefacts.
+
+Up to V1.0.56, there was visible dithering with Anti-RBE enabled. V1.099 (as of 04/27/2026) seemed to have significantly reduced/resolved this issue [Rob79](https://www.avsforum.com/posts/64583972/).
+
 # Comparisons
 
 ## To Epson QB1000
