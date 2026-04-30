@@ -223,9 +223,9 @@ TN has a proprietary mount interface, not compatible with JVC Chief RPMA-281 ([X
 
 [grendelrt](https://www.avsforum.com/posts/64574831/) posted a photo of the TNM bottom with measurements for the positions of the screw holes. Note that the internal fan is in the bottom left.
 
+![](https://www.avsforum.com/attachments/93217-jpg.3906472) More detailled measurements of the bottom of TNM from [alexlucianobranca](https://www.avsforum.com/posts/64587455/).
+
 [SLC1989](https://www.avsforum.com/posts/64579364/) posted dimensions of official XGIMI ceiling mount for TN.
-
-
 
 ### Air flow and projector placement
 
