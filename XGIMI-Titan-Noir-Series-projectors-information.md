@@ -189,7 +189,7 @@ TN will recognize an RS232/USB adapter when connected to one of its USB ports an
 
 TBD: Can not get the projector to keep powering USB ports when switched off, even though RS232 functionality is enabled (V.1.0.56, 04/24/2026). But that does not seem to be a problem...
 
-[realHcD](https://www.avsforum.com/posts/64587531/) describes a working solution to remotely control the TNM via RS232 using two USB/RS232 adapters connected with a null-model RS232 cable. This includes working powering on of the TNM.
+[realHcD](https://www.avsforum.com/posts/64587531/) describes a working solution to remotely control the TNM via RS232 using two USB/RS232 adapters connected with a null-model RS232 cable. This includes working powering on of the TNM. [Post with link to source code](https://www.avsforum.com/posts/64587574/).
 
 #### CEC
 
