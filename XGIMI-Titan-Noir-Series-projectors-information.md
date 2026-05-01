@@ -191,7 +191,7 @@ TN will recognize an RS232/USB adapter when connected to one of its USB ports an
 
 Note that the TN GUI actually brings up a warning that the RS232 functionality reqiures an official XGIMi RS232 adapter. Yet so far, there does not seem to be any such official XGMI adapter.
 
-![](https://www.avsforum.com/attachments/1777652756147-png.3907106) From realHcD.
+![](https://www.avsforum.com/attachments/1777652798889-png.3907107) From realHcD.
 
 TBD: Can not get the projector to keep powering USB ports when switched off, even though RS232 functionality is enabled (V.1.0.56, 04/24/2026). But that does not seem to be a problem...
 
