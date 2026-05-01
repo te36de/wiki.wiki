@@ -183,6 +183,8 @@ On H20, all three formats, Frame-Packed (FP), Top-And-Bottom (TAB) and Side-By-S
 
 TN can be paired with additional Bluetooth remotes beside its original one. For example, a Sofabaton U2 can be paired with it, which is a programmable remote control supporting programmable bluetooth. However no one seem to have figured out if/how one could power-on the TN from such a third-party bluetooth remote.
 
+[Mevlock](https://www.avsforum.com/posts/64589529/) points to the github repo [[https://github.com/manymuch/Xgimi-4-Home-Assistant]] with code to send bluetooth messages to XGIMI projectors and explanations how to extract the necessary device specific token information from snooping on messages between the original remote and the projector. This should allow to power on the TN projector via bluetooth from such an implementation.
+
 #### RS232
 
 TN will recognize an RS232/USB adapter when connected to one of its USB ports and then offer remote control via the serial port [RS232 control](https://helpcenter.xgimi.com/hc/en-gb/articles/56722563145369-How-do-I-use-RS232-control-on-the-TITAN-Noir-Series-projector). Note that the command set also supports reading temperature warnings from the projector.
