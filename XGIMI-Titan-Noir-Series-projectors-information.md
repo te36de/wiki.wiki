@@ -270,6 +270,69 @@ Four year support cycle for firmware [XGIMI Tech](https://www.avsforum.com/posts
 
 [For Kickstarter purchases] "XGIMI offers a 2-year warranty for the Titan Noir Series, covering defects in materials and workmanship under normal use. The warranty period starts from the original purchase date (or longer if required by local laws). To ensure your warranty coverage, we recommend registering your product as soon as you receive it via our Warranty Registration page. We are committed to supporting our customers and will continue to provide assistance throughout your product’s lifecycle. Our after-sales service includes technical support, mail-in service options where applicable, and other solutions to help resolve any issues you may encounter. If you need help with a warranty claim or have any questions, please feel free to contact us at [advanced-support@xgimi.com](mailto:advanced-support@xgimi.com)." [Yoyo](https://www.avsforum.com/posts/64575193/)
 
+# Physical Setup
+
+## Air Circulation
+
+Please refer to the physical specification section for the clearance required by the projector to have enough air circulation. You can also always check the temperature reported by the projector to see if it's operating normally: "General"->"About"->"Device Information"->"Temperature". Good temperatures are between 32C and 44C (TBD: guessing from some measured temperatures).
+
+## eARC
+
+HDMI 1 input supports (e)ARC. If you have an AVR, you should connect it to HDMI 1. If you then want to connect other HDMI sources to HDMI 1 or HDMI 2 and have audio played back via (e)ARC, you need to enable "Signal Source"->"CEC Control"->"CEC Control". This is required for (e)ARC.
+
+## Levelling
+
+You can level the projectors by its legs which can be screwed in and out of they screw sockets. You can control the correct leveling of the projector by bringing up the "Image Correction" -> "Horizontal Auxillary Installation Screen":
+
+![](https://www.avsforum.com/attachments/20260501_144441-jpg.3907031) From [te36](https://www.avsforum.com/goto/post?id=64589349).
+
+## Ceiling Mount
+
+You need to remove the projectors feet including their attachment to use a ceiling mount. See specification section for more details on the positioning of the four screw holes of the feet attachment where also the ceiling mount needs to be attached.
+
+## Upside Down Shelf Installation
+
+You may also wish to consider installing the projector upside down even when just on a shelf because this may help to improve the air flow and reduce the operating temperature of the projector. However, this is not a currently supported option by XGIMI, and you need to construct your own feet to provide some distance between the then bottom of the projector (the original top with some ventilation holes) and the surface that you place it on. Always check the operating temperature via "General"->"About"->"Device Information"->"Temperature". The temperature should be lower as when operating the projector with its original feet. Also consider what type of feet construction you need to have the projector level - for example if the surface where you put the projector is itself not perpendicular to the wall.
+
+!()[https://www.avsforum.com/attachments/20260501_141212-jpg.3907019] Example upside down installation on a shelf with simple rubber feet from [te36](https://www.avsforum.com/posts/64589349/).
+
+# User Interface
+
+## Signal Source
+
+### HDMI input settings
+
+The projector has 3 HDMI input. The "HDMI <n>" menu choices under Signal Source allow you to switch to the respective "HDMI <n>" input, but only when a signal is detected on it. 
+
+The "HDMI <n> Settings" sub menu allow to configure setting that will be re-activated when switching to that HDMI input. These can only be configured, when a signal is detect on the HDMI input. 
+
+The three "Picture Mode of Video" settings: "Picture Mode", "Game Enhanced Mode" and "3D Settings" are the same settings as in the Brightness & Display settings and explained there. These settings will be restored when switching from another input to this HDMI input.
+
+#### HDMI Aspect Ratio
+
+"HDMI Aspect Ratio" allows to specify whether 16:9 or 4:3 should be used. These are the only two aspect ratios supported by HDMI as part of its signaling. Not all HDMI sources send that HDMI aspect ratio information. Typically one would select "16:9", only older TV media players that could switch between PAL/NTSC 4:3 video and 16:9 video would benefit from an "Auto" setting. The difference between "Auto" and "Original Ratio" is unclear.
+
+#### Color Range
+
+"Color Range" specifies which signal values from HDMI to expect as black and white. In "Full" this is for 8-bit 0 for black and 255 for white. In "Limited" range it is 16 for black and 235 for white. Traditionally, computer HDMI signals used "Full" whereas consumer video equipment uses "Limited" - because digital media also normally only uses "Limited". With more computers also being set up to display digital media, they more often then not also use "Limited". This setting is best left to "Auto" where the projector determines the range from the presence or absence of those values only used in "Full" within the video signal. If in doubt, set to "Full", if this makes the black on screen grey, then the signal is "Limited". 
+
+#### HDMI Mode
+
+"HDMI Mode" specifies the EDID signal generated by the projector for connected media sources via HDMI. in "Compatible Mode", the projector only indicates resolutions that are supported by HDMI 1.4b gross HDMI bitrate of 10.2 Gbps. This ensures that the video should generate a video signal that also works across the worst possible HDMI cable. In "Enhanced Mode", the projector reports its full EDID, including resolutions requiring 18 Gbps "HDMI 2.0" cables, such as 4k@60 with 4:2:2 or 4:4:4 signal. 
+
+Note that the projector also supports resolutions up to 24Gbps,but these are not indicated in the EDID (TBD: correct?).
+
+### File Manager
+
+The File Manager counts as a "Signal Source" because its main purpose is the play back of audio/video files from internal flash memory or plugged-in USB sticks. 
+
+When pressing "OK" long, you can also copy files between USB stick and internal memory.
+
+### CEC Control
+
+When enabled, "CEC Control" claims to allow to control devices connected through HDMI. TBD: It is unclear what control can be exercised from the XGIMI remote control because it does not seem to have any specific keys for this. Note though that it seems to be necessary to enable this option to activate ARC output on HDMI 1. 
+
+
 # Measurements
 
 ## Resolution and Sharpness
