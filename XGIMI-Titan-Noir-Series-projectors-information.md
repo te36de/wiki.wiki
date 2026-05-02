@@ -290,11 +290,21 @@ You can level the projectors by its legs which can be screwed in and out of they
 
 You need to remove the projectors feet including their attachment to use a ceiling mount. See specification section for more details on the positioning of the four screw holes of the feet attachment where also the ceiling mount needs to be attached.
 
+The projector will automatically turn around the image when it discovers that it is operating upside down (via built-in sensor).
+
 ## Upside Down Shelf Installation
 
 You may also wish to consider installing the projector upside down even when just on a shelf because this may help to improve the air flow and reduce the operating temperature of the projector. However, this is not a currently supported option by XGIMI, and you need to construct your own feet to provide some distance between the then bottom of the projector (the original top with some ventilation holes) and the surface that you place it on. Always check the operating temperature via "General"->"About"->"Device Information"->"Temperature". The temperature should be lower as when operating the projector with its original feet. Also consider what type of feet construction you need to have the projector level - for example if the surface where you put the projector is itself not perpendicular to the wall.
 
+The projector will automatically turn around the image when it discovers that it is operating upside down (via built-in sensor).
+
 !()[https://www.avsforum.com/attachments/20260501_141212-jpg.3907019] Example upside down installation on a shelf with simple rubber feet from [te36](https://www.avsforum.com/posts/64589349/).
+
+## Keystone Settings
+
+This article does not explain how to use keystoning because it is usually considered to be a bad technique as it reduces the visual resolution by not using the full DMD panel 1:1.
+
+However, some users reported that automatic keystoning may sometimes have been enabled/set automatically during installation. So, unless you really must use it, always check that all keystone settings in "Image Correction"->"Keystone Settings" are disabled, and examine in "Image Correction"->"Manual Keystone", that all four corners of the image extend to all four corners of the DMD panel (leave no pixels unused!).
 
 # User Interface
 
