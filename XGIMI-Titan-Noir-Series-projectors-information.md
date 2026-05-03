@@ -447,6 +447,11 @@ And then it can also look even darker (in iris f7.0) than the S7, even my VMax c
 But it can also (in dynamic) look almost as bright as the C5, with the same popping colors, but simulateously also almost as dark as the S7. And it has full res 3D, which none of the others have
 And it is the most silent of the three."
 
+## To JVC/Christie
+[Javs](https://www.avsforum.com/posts/64591775/) provided a graph comparing ADL contrast between different TN f-stop and JVC X9550 as well as Christie Gryffin projectors:
+
+![](https://www.avsforum.com/attachments/output-23-png.3907795)
+
 # Reviews
 
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
