@@ -300,7 +300,7 @@ You may also wish to consider installing the projector upside down even when jus
 
 The projector will automatically turn around the image when it discovers that it is operating upside down (via built-in sensor).
 
-!()[https://www.avsforum.com/attachments/20260501_141212-jpg.3907019] Example upside down installation on a shelf with simple rubber feet from [te36](https://www.avsforum.com/posts/64589349/).
+![](https://www.avsforum.com/attachments/20260501_141212-jpg.3907019) Example upside down installation on a shelf with simple rubber feet from [te36](https://www.avsforum.com/posts/64589349/).
 
 ## Keystone Settings
 
