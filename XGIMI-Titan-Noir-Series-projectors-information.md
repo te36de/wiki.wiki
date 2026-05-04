@@ -421,6 +421,12 @@ TN support "Rainbow Effect" (RBE) reduction, which can be enabled by configuring
 
 Up to V1.0.56, there was visible dithering with Anti-RBE enabled. V1.099 (as of 04/27/2026) seemed to have significantly reduced/resolved this issue [Rob79](https://www.avsforum.com/posts/64583972/). However, compared to Atherion Max and Valerion Max products, dithering is still stronger visible [xfsbikerhcjcx](https://www.avsforum.com/posts/64584081/).
 
+## Noise level
+
+[te36](https://www.avsforum.com/posts/64593794/) measured a noise level of ca. 29 dBA in a distance of about 1 meter and 47 dBA directly on top of the exhaust fan. This noise level is the same whether the projector operates at brightness 1 and requiring 100W power or at brightness 10 and requiring 200W. This noise level is comparable to Epson EH-TW7400 in ECO mode.
+
+![](https://www.avsforum.com/attachments/20260504_145559-jpg.3908351)
+
 # Comparisons
 
 ## To Epson QB1000
