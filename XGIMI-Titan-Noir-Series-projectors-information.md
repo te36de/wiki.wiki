@@ -233,6 +233,10 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 "China will have its own version with a similar look. However, none of the Chinese versions will work outside the China mainland." [NeeNee5157](https://www.avsforum.com/posts/64574763/).
 
+### Dimensions from front
+
+![](https://www.avsforum.com/attachments/1777360906507-jpeg.3908348/) from [Mevlock](https://www.avsforum.com/posts/64593772/)
+
 ### Ceiling mounting 
 
 For ceiling mounting, you have to unscrew the two 'feet' constructs and attach the ceiling mount to those four screw holes. They are screwed by four M6x25 screws [realHcD](https://www.avsforum.com/posts/64582942/).
@@ -355,7 +359,6 @@ When pressing "OK" long, you can also copy files between USB stick and internal 
 ### CEC Control
 
 When enabled, "CEC Control" claims to allow to control devices connected through HDMI. TBD: It is unclear what control can be exercised from the XGIMI remote control because it does not seem to have any specific keys for this. Note though that it seems to be necessary to enable this option to activate ARC output on HDMI 1. 
-
 
 # Measurements
 
