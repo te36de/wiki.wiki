@@ -269,6 +269,10 @@ In addition:
 
 * [Yoyo](https://www.avsforum.com/posts/64554052/) says: "The decorative openings on the top panel also contribute partially to air intake, further supporting overall cooling efficiency.". [JonnyVee](https://www.avsforum.com/posts/64573051/) says "when looking through the opening (of the top panel opening) its completely blocked by the HDMI board. An inch of clearance will be fine".  Therefore, it may be a good option to put the TN upside down on a table with just some sufficient distance feets, therefore levering also natural convection - as long as rear air intake and then top air exhaust have both enough clearance.
 
+Further discussions about likely air flow from [Guy_Kuo/te36](https://www.avsforum.com/posts/64596176/):
+
+!()[https://www.avsforum.com/attachments/xgimi-cooling-system-fixed-jpeg.3909044]
+
 ## Electrical
 
 Power brick is 
