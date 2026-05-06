@@ -2,14 +2,29 @@
 
 This wiki page lists the tests and issues done with the TNM provided to me by XGIM by 04/23/2026 [te36@AVSforum].
 
-# Issues
+# Issues reported to XGIMI
 
-Fan Noise at lower brightnesses is louder than necessary.
+The following is the list of issues reported to XGIMI. They are detailled below in their own sections.
 
-System display of temperature is not working.
+1. BUG/Major: In non-game mode, small details on edges get de-colorized to grey/black, looks like a bug in the YUV 4:2:2 processing. Happens for both HDR/SDR and any HDMI input signal, as well as for Media Player (File Manager) built into TNM.
 
-Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB.
+1. BUG/Major: Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB.
 
+1. BUG/Feature?: Fan Noise at lower brightnesses is louder than necessary.
+
+1. BUG/Minor:System display of temperature is not working well.
+
+1. BUG/Feature?: WiFi AP mode does not work
+
+1. BUG/Feature?: Custom Boot Logo upload does not work
+
+## Decolorization in non-game mode
+
+TNM does turn colored edge-pixels of larger objects into black or grey. This is a severe bug of video signal processing. It happens in SDR and HDR, resolution independent. It does nothappen in Game Mode, but only non-game mode. Speculation is that it is a bug in the conversion of input video signal into YUV422 which seems to be used for internal processing (whereas game mode converts to RGB444). Details in AVSforum posts:
+
+[[https://www.avsforum.com/posts/64584777/]]
+
+[[https://www.avsforum.com/posts/64585758/]]
 ## Fan Noise
 
 [AVSpost](https://www.avsforum.com/posts/64576721/):
