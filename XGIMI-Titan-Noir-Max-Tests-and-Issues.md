@@ -72,6 +72,18 @@ General->About->Device-Information->Temperature always shows 36 C temperature, a
 
 Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB. (04/24/2026/V1.0.56).
 
+# Minor: Wireless Hotspot feature not working
+
+userjot bug post: [[https://xgimi.userjot.com/board/p/wireless-hotspot-not-working]]
+
+Fix or remove.
+
+# Minor: Custom Boot Logo Upload notworking
+
+userjot bug post: [[https://xgimi.userjot.com/board/p/custom-boot-logo-upload-not-working]]
+
+Fix or remove.
+
 # Open Questions
 
 # Possible Issues
