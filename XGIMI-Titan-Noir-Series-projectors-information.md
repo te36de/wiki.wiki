@@ -235,7 +235,9 @@ TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-
 
 ### Dimensions from front
 
-![](https://www.avsforum.com/attachments/1777360906507-jpeg.3908348/) from [Mevlock](https://www.avsforum.com/posts/64593772/)
+![](https://www.avsforum.com/attachments/measurement-jpg.3909046/) from [Yoyo](https://www.avsforum.com/posts/64596185/)
+
+See also diagram from [Mevlock](https://www.avsforum.com/posts/64593772/)
 
 ### Ceiling mounting 
 
