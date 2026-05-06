@@ -22,9 +22,15 @@ The following is the list of issues reported to XGIMI. They are detailled below 
 
 TNM does turn colored edge-pixels of larger objects into black or grey. This is a severe bug of video signal processing. It happens in SDR and HDR, resolution independent. It does nothappen in Game Mode, but only non-game mode. Speculation is that it is a bug in the conversion of input video signal into YUV422 which seems to be used for internal processing (whereas game mode converts to RGB444). Details in AVSforum posts:
 
+Disovery of problem without understanding yet:
+[[See https://www.avsforum.com/posts/64583797/]]
+
+Analysis:
 [[https://www.avsforum.com/posts/64584777/]]
 
+Addendum:
 [[https://www.avsforum.com/posts/64585758/]]
+
 ## Fan Noise
 
 [AVSpost](https://www.avsforum.com/posts/64576721/):
@@ -65,10 +71,6 @@ General->About->Device-Information->Temperature always shows 36 C temperature, a
 ## Serial Port Power
 
 Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB. (04/24/2026/V1.0.56).
-
-# Incorrectly displaying test image
-
-See https://www.avsforum.com/posts/64583797/
 
 # Open Questions
 
