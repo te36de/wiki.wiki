@@ -271,7 +271,7 @@ In addition:
 
 Further discussions about likely air flow from [Guy_Kuo/te36](https://www.avsforum.com/posts/64596176/):
 
-!()[https://www.avsforum.com/attachments/xgimi-cooling-system-fixed-jpeg.3909044]
+![](https://www.avsforum.com/attachments/xgimi-cooling-system-fixed-jpeg.3909044)
 
 ## Electrical
 
