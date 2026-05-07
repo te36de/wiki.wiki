@@ -211,7 +211,9 @@ TBD: Can not get the projector to keep powering USB ports when switched off, eve
 
 #### CEC
 
-TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-How-do-I-enable-HDMI-CEC-on-the-TITAN-Noir-Series-projector)
+TN supports [CEC](https://helpcenter.xgimi.com/hc/en-gb/articles/56618294024473-How-do-I-enable-HDMI-CEC-on-the-TITAN-Noir-Series-projector).
+
+A CEC dongle with WiFi such as [SLWF-08](https://smartlight.me/smart-home-devices/wifi-devices/slwf-08-controller) connected to a HDMI port of the TN projector can potentially be used to overcome the problems of powering on the TN from serial connection [Mevlock](https://www.avsforum.com/posts/64598097/).
 
 ## Other Specs
 
