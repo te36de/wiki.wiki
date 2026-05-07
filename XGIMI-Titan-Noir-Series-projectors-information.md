@@ -479,6 +479,25 @@ And it is the most silent of the three."
 
 ![](https://www.avsforum.com/attachments/output-23-png.3907795)
 
+## To Valerion VisionMaster Max
+
+Benefits of TNM:
+
+* Higher Brightness. For example in one recommended contrast/brightness setting "...2.3x brighter while achieving slightly higher native contrast" [smarthomehookup](https://www.avsforum.com/posts/64569968/)
+* Better EBL (Enhanced Black Level) without color shifting when using subtitles
+* Full Resolution 3D with RBE-Reduction (note that full 3D resolution still promised for VMax)
+* Horizontal lens shift (both have vertical lens shift)
+* Dynamic Iris
+* More silent
+* Lens memory with shortcut buttons (promised in future firmware upgrade)
+* Longer Zoom 
+
+Unless otherwise noted, these claims come from [realHcD](https://www.avsforum.com/posts/64596693/).
+
+Downsides of TNM
+* As of 05/2025, RBE-Reduction has still issues and is generally not considered to be on-par with Valerion Max RBE-Reduction.
+* Rolling-buffer introduces new artefacts "color tearing", which while significantly reduced over H20 are completely absent from VMax.
+
 # Reviews
 
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
