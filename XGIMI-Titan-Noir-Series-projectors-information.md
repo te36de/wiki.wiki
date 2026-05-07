@@ -324,6 +324,9 @@ The projector will automatically turn around the image when it discovers that it
 
 ![](https://www.avsforum.com/attachments/20260501_141212-jpg.3907019) Example upside down installation on a shelf with simple rubber feet from [te36](https://www.avsforum.com/posts/64589349/).
 
+![](https://www.avsforum.com/attachments/leg2-jpg.3909498/)
+adjustable feet example from [macuniverse](https://www.avsforum.com/posts/64598013/).
+
 ## Keystone Settings
 
 This article does not explain how to use keystoning because it is usually considered to be a bad technique as it reduces the visual resolution by not using the full DMD panel 1:1.
