@@ -495,10 +495,15 @@ Benefits of TNM:
 Unless otherwise noted, these claims come from [realHcD](https://www.avsforum.com/posts/64596693/).
 
 Downsides of TNM
+
 * As of 05/2025, RBE-Reduction has still issues and is generally not considered to be on-par with Valerion Max RBE-Reduction.
 * Rolling-buffer introduces new artefacts "color tearing", which while significantly reduced over H20 are completely absent from VMax.
 
 # Reviews
+
+## [Hatoraid Cowboy Cinema](https://www.youtube.com/watch?v=Di4ykg57cfk)
+
+Interesting comparison of TNM Dynamic Tone Mapping versus MadVR reference for various scenes.
 
 ## [Alex Luciano Brancale - preview](https://alexlucianobrancale.wordpress.com)
 
