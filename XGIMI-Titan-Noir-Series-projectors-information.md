@@ -453,6 +453,8 @@ Up to V1.0.56, there was visible dithering with Anti-RBE enabled. V1.099 (as of 
 
 ![](https://www.avsforum.com/attachments/20260504_145559-jpg.3908351)
 
+[alexlucianobrancale](https://www.avsforum.com/members/alexlucianobrancale.9590131/) noise measurement.
+
 # Comparisons
 
 ## To Epson QB1000
