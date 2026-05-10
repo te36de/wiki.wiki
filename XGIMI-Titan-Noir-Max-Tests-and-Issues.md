@@ -6,6 +6,8 @@ This wiki page lists the tests and issues done with the TNM provided to me by XG
 
 The following is the list of issues reported to XGIMI. They are detailled below in their own sections.
 
+1. Main reporter: Tim (xfsbiker...): "blocking" artefacts
+
 1. BUG/Major: In non-game mode, small details on edges get de-colorized to grey/black, looks like a bug in the YUV 4:2:2 processing. Happens for both HDR/SDR and any HDMI input signal, as well as for Media Player (File Manager) built into TNM.
 
 1. BUG/Major: Serial ports do no get power even though RS232 feature is configured. Hence a normal RS232/USB adapter will not work to power on the Titan - it requires power from USB.
@@ -17,6 +19,18 @@ The following is the list of issues reported to XGIMI. They are detailled below 
 1. BUG/Feature?: WiFi AP mode does not work
 
 1. BUG/Feature?: Custom Boot Logo upload does not work
+
+## Blocking artefacts
+
+Post for new pattern and results from [xfsbikerhcjcx](https://www.avsforum.com/posts/64599338/)
+
+[DaGamePimp](https://www.avsforum.com/posts/64599659/) pattern visible paused on H20.
+
+Old pattern [[https://www.youtube.com/watch?v=28z6u6D30MA]] insights following (from [xfsbikerhcjcx](https://www.avsforum.com/posts/64599444/):
+
+[DaGamePimp](https://www.avsforum.com/posts/64599408/) problem seems to be present on H20 during motion. Does not show visual evidence except for clean image.
+
+[xfsbikerhcjcx](https://www.avsforum.com/posts/64599439/) VMax also show minor artefacts during motion, but not when paused.
 
 ## Decolorization in non-game mode
 
