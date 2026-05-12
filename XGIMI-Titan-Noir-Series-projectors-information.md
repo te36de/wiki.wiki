@@ -119,6 +119,10 @@ The iris' can be configured statically for one out of five aperture steps. Each 
 
 This ... "Dual Iris system has been developed  to deliver significantly improved black-level performance compared with conventional single-iris solutions. By using two independently controlled irises, the system enables more precise stray-light control, minimizing unwanted light leakage and achieving additional contrast enhancement. In addition, a finely tuned Dynamic Iris mode and an enhanced DBLE algorithm further optimize real-time light modulation. Through coordinated hardware and software control, black levels are significantly deepened while preserving highlight integrity and image stability." [Yoyo](https://www.avsforum.com/posts/64560061/).
 
+### X-Vision Chip
+
+The TN series projectors employ the XGIMI XV (X-Vision) chip for features such as likely dynamic tone mapping, between MediaTek SoC and DLPC chip. The X-Vision chip is likely the Titan2-PG2T160H - see [[https://www.pangomicro.com/product/titan_family/194.html]] as seen from TN firmware update files.
+
 ### Audio
 
 Of the three HDMI ports on the TN, HDMI port 1 support eARC, so it can pass through audio from  one of the two other HDMI ports (or built in Media Player app) to an Audio Video Receiver (AVR) or speaker system with HDMI. This setup is especially useful when the video signal of a source has more video functionality such as higher resolution, VRR or ALLM which are supported by the TN, but not the AVR. Typically, game consoles likely have these features and do benefit from being directly connected to the TN if the AVR can not pass through all these features.
